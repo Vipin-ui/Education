@@ -1,0 +1,1681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Seminar 2025 - Education Master</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Join our educational seminars and workshops">
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-mob.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+            background: #f8f9fa;
+        }
+
+        /* Hero Section */
+        .seminar-hero {
+            position: relative;
+            height: 65vh;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .seminar-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200') center/cover;
+            opacity: 0.15;
+            animation: zoomIn 20s ease-in-out infinite alternate;
+        }
+
+        @keyframes zoomIn {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero-content p {
+            font-size: 1.4rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 10px 25px;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+
+        /* Stats Counter Section */
+        .stats-section {
+            background: white;
+            padding: 60px 0;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+            margin-top: -50px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 30px 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .stat-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ff6b6b;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Featured Seminar Section */
+        .featured-seminar {
+            padding: 80px 0;
+            background: linear-gradient(to bottom, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .section-title h2 span {
+            color: #ff6b6b;
+        }
+
+        .section-title p {
+            color: #666;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .seminar-main-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .seminar-main-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(255, 107, 107, 0.2);
+        }
+
+        .seminar-image-wrapper {
+            position: relative;
+            height: 400px;
+            overflow: hidden;
+        }
+
+        .seminar-image-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+            border-radius: 71px;
+        }
+
+        .seminar-main-card:hover .seminar-image-wrapper img {
+            transform: scale(1.1);
+        }
+
+        .seminar-badge {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+        }
+
+        .seminar-content {
+            padding: 40px;
+        }
+
+        .seminar-content h3 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .seminar-content p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .seminar-details {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .detail-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .detail-item:hover {
+            background: #ff6b6b;
+            color: white;
+            transform: translateX(5px);
+        }
+
+        .detail-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            color: white;
+        }
+
+        .detail-item:hover .detail-icon {
+            background: white;
+            color: #ff6b6b;
+        }
+
+        .detail-info strong {
+            display: block;
+            font-size: 0.85rem;
+            margin-bottom: 5px;
+            opacity: 0.8;
+        }
+
+        .detail-info span {
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        /* Original Form Section (Preserved) */
+        .c-all.p-semi {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .semi-inn {
+            display: flex;
+            flex-wrap: wrap;
+            max-width: 1200px;
+            margin: 0 auto;
+            gap: 40px;
+        }
+
+        .semi-left {
+            flex: 1;
+            min-width: 300px;
+            padding: 40px;
+        }
+
+        .semi-right {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .semi-text h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 25px;
+        }
+
+        .semi-text p {
+            color: #fffdfd;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .semi-deta ul {
+            list-style: none;
+            padding: 0;
+            margin: 30px 0;
+        }
+
+        .semi-deta ul li {
+            /* padding: 15px; */
+            /* margin-bottom: 10px; */
+            background: #f8f9fa;
+            border-radius: 10px;
+            font-weight: 600;
+            color: #333;
+            transition: all 0.3s ease;
+        }
+
+        .semi-deta ul li:hover {
+            background: #ff6b6b;
+            color: white;
+            transform: translateX(10px);
+        }
+
+        .semi-deta ul li span {
+            color: #ff6b6b;
+            margin-left: 10px;
+        }
+
+        .semi-deta ul li:hover span {
+            color: white;
+        }
+
+        .help-line {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #ff6b6b;
+            margin-top: 30px;
+        }
+
+        .semi-form {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(255, 107, 107, 0.3);
+        }
+
+        .semi-form .form-control {
+            padding: 15px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.9);
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            margin-bottom: 20px;
+        }
+
+        .semi-form .form-control:focus {
+            border-color: white;
+            box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.5);
+            outline: none;
+            background: white;
+        }
+
+        .light-btn {
+            background: white;
+            color: #ff6b6b;
+            border: none;
+            padding: 15px 50px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .light-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 255, 255, 0.4);
+            background: #fff;
+        }
+
+        /* Upcoming Seminars Grid */
+        .upcoming-seminars {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .seminar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .seminar-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .seminar-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 107, 107, 0.2);
+        }
+
+        .seminar-card-image {
+            position: relative;
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .seminar-card-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .seminar-card:hover .seminar-card-image img {
+            transform: scale(1.1);
+        }
+
+        .seminar-date-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: white;
+            padding: 10px 15px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+
+        .seminar-date-badge .day {
+            display: block;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ff6b6b;
+            line-height: 1;
+        }
+
+        .seminar-date-badge .month {
+            display: block;
+            font-size: 0.9rem;
+            color: #666;
+            text-transform: uppercase;
+        }
+
+        .seminar-card-content {
+            padding: 25px;
+        }
+
+        .seminar-card-content h4 {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .seminar-card-content p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .seminar-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 15px;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .seminar-time {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .register-btn {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .register-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255, 107, 107, 0.4);
+            text-decoration: none;
+            color: white;
+        }
+
+        /* Speakers Section */
+        .speakers-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .speakers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .speaker-card {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+        }
+
+        .speaker-card:hover {
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transform: translateY(-5px);
+        }
+
+        .speaker-image {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 20px;
+            border-radius: 50%;
+            overflow: hidden;
+            border: 5px solid #ff6b6b;
+            position: relative;
+        }
+
+        .speaker-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .speaker-card:hover .speaker-image img {
+            transform: scale(1.1);
+        }
+
+        .speaker-card h4 {
+            font-size: 1.3rem;
+            color: #333;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        .speaker-card p {
+            color: #ff6b6b;
+            font-size: 0.95rem;
+            margin-bottom: 15px;
+        }
+
+        .speaker-bio {
+            color: #666;
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+      
+        
+
+.footer {
+            background-color: #000000;
+            padding: 3rem 1rem 61%;
+        }
+
+        .footer-container {
+            width: 100%;
+            max-width: 80rem;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 3rem 2rem;
+        }
+
+        img#logic {
+    width: 32%;
+    border-radius: 24%;
+}
+        /* Logo Section */
+        .footer-logo-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-logo {
+            display: inline-block;
+        }
+
+        .footer-divider {
+            width: 100%;
+            max-width: 13rem;
+            height: 1px;
+            margin-top: 2rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-description {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 1.5rem;
+            max-width: 32rem;
+            line-height: 1.625;
+        }
+
+        /* Links Sections */
+        .footer-links-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-section-title {
+            font-size: 0.875rem;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .footer-link {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #ffffff;
+        }
+
+        /* Subscribe Section */
+        .footer-subscribe-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .subscribe-form {
+            display: flex;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            gap: 0.5rem;
+            height: 3.25rem;
+            max-width: 20rem;
+            width: 100%;
+            border-radius: 9999px;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        .subscribe-input {
+            width: 100%;
+            height: 100%;
+            padding-left: 1.5rem;
+            outline: none;
+            font-size: 0.875rem;
+            background-color: transparent;
+            color: #ffffff;
+            border: none;
+        }
+
+        .subscribe-input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.75rem;
+        }
+
+        .subscribe-button {
+            background: linear-gradient(to bottom, #5623D8, #7B53E2);
+            width: 14rem;
+            height: 2.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            color: #ffffff;
+            cursor: pointer;
+            margin-right: 0.375rem;
+            border: none;
+            transition: transform 0.2s;
+        }
+
+        .subscribe-button:active {
+            transform: scale(0.95);
+        }
+
+        /* Bottom Section */
+        .footer-bottom-divider {
+            width: 100%;
+            height: 1px;
+            margin-top: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .footer-copyright {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .footer-legal-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .footer-legal-link {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-legal-link:hover {
+            color: #ffffff;
+        }
+
+        .footer-separator {
+            width: 1px;
+            height: 1rem;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Responsive Styles */
+        @media (min-width: 768px) {
+            .footer {
+                padding: 3rem 1.5rem;
+            }
+
+            .footer-logo-section,
+            .footer-links-section,
+            .footer-subscribe-section {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-logo-section {
+                width: 45%;
+            }
+
+            .footer-links-section {
+                width: 45%;
+            }
+
+            .footer-subscribe-section {
+                width: 45%;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer {
+                padding: 3rem 2rem;
+            }
+
+            .footer-logo-section {
+                width: 35%;
+            }
+
+            .footer-links-section {
+                width: 15%;
+            }
+
+            .footer-subscribe-section {
+                width: 25%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+  
+    <section>
+            <div class="ed-mob-menu">
+                <div class="ed-mob-menu-con">
+                    <div class="ed-mm-left">
+                        <div class="wed-logo">
+                            <a href="index.html"><img src="images/12.png" alt="" /></a>
+                        </div>
+                    </div>
+                    <div class="ed-mm-right">
+                        <div class="ed-mm-menu">
+                            <a href="#!" class="ed-micon">
+                                <i class="fab fa-bars"></i>
+                            </a>
+                            <div class="ed-mm-inn">
+                                <a href="#!" class="ed-mi-close">
+                                    <i class="fab fa-times"></i>
+                                </a>
+                                <h4>All Courses</h4>
+                               
+                                <h4>User Account</h4>
+                                <ul>
+                                    <li>
+                                        <a href="Sign.html">Sign In</a>
+                                    </li>
+                                    <li>
+                                        <a href="register.html" >Register</a>
+                                    </li>
+                                </ul>
+                                <h4>All Pages</h4>
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="about.html">About us</a>
+                                    </li>
+                                    <li>
+                                        <a href="admission.html">Admission</a>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="course-details.html">Course details</a>
+                                    </li>
+                                    <li>
+                                        <a href="awards.html">Awards</a>
+                                    </li>
+                                    <li>
+                                        <a href="seminar.html">Seminar</a>
+                                    </li>
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-details.html">Event details</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-register.html">Event register</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                                <h4>User Profile</h4>
+                                <ul>
+                                    <li>
+                                        <a href="dashboard.html">User profile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-courses.html">Courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-exams.html">Exams</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-profile.html">Prfile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-time-line.html">Time line</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <section>
+        <!-- TOP BAR -->
+        <div class="ed-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="ed-com-t1-left">
+                            <ul>
+                                <li><a href="#">📍 Address
+                                        Lake Road, Suite 180
+                                        Farmington Hills, Michigan, U.S.A.
+                                    </a>
+                                </li>
+                                <li><a href="#">Phone: +101-1231-1231</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-right">
+                            <ul>
+                                <li><a href="Sign.html" >Sign In</a>
+                                </li>
+                                <li><a href="register.html">Sign Up</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-social">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook" ></i></a>
+                                </li>
+                                <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                                </li>
+                                <li><a href="#"><i class="fab fa-x-twitter" ></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LOGO AND MENU SECTION -->
+
+       <div class="top-logo" data-spy="affix" data-offset-top="250">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="wed-logo">
+                                <a href="index.html"><img src="images/12.png" alt="" ></a>
+                            </div>
+                            <div class="main-menu">
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li class="about-menu">
+                                        <a href="about.html" class="mm-arr">About us</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="about-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay menu-about" href="admission.html">
+                                                                <img src="images/h-about.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s2">
+                                                        <p>Want to change the world? At Berkeley we’re doing just that. When you join the Golden Bear community, you’re part of an institution that shifts the global conversation every single day.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s3">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="all-courses.html">All Courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="course-details.html">Course details</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="about.html">About</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="admission.html">Admission</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="awards.html">Awards</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s4">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="dashboard.html">Student profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-courses.html">Dashboard courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-exams.html">Dashboard exams</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-profile.html">Dashboard profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-time-line.html">Dashboard timeline</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="admi-menu">
+                                        <a href="#" class="mm-arr">Admission</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="admi-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="about.html">
+                                                                <img src="images/h-about1.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="admission.html">
+                                                                <img src="images/h-adm1.jpg" alt="">
+                                                                <span>Admission</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="admission.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="awards.html">
+                                                                <img src="images/h-cam1.jpg" alt="">
+                                                                <span>History & awards</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="awards.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s4">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="seminar.html">
+                                                                <img src="images/h-res1.jpg" alt="">
+                                                                <span>Seminar 2025</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="seminar.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All Courses</a>
+                                    </li>
+                                    <!--<li><a class='dropdown-button ed-sub-menu' href='#' data-activates='dropdown1'>Courses</a></li>-->
+                                   
+                                    
+
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="dashboard.html">Student</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="all-drop-down-menu"></div>
+                    </div>
+                </div>
+            </div>
+
+       
+        <div class="search-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="search-form">
+                            <form>
+                                <div class="sf-type">
+                                    <div class="sf-input">
+                                        <input type="text" id="sf-box" placeholder="Search course and discount courses">
+                                    </div>
+                                    <div class="sf-list">
+                                       <h4>Top Courses</h4>
+                                        <ul>
+                                            <li><a href="course-details.html">Web Development</a></li>
+                                            <li><a href="course-details.html">Data Science & Analytics</a></li>
+                                            <li><a href="course-details.html">Graphic Design & Digital Arts</a></li>
+                                            <li><a href="course-details.html">Artificial Intelligence & Machine Learning</a></li>
+                                            <li><a href="course-details.html">Business & Entrepreneurship</a></li>
+                                            <li><a href="course-details.html">Creative Writing & Journalism</a></li>
+                                            <li><a href="course-details.html">Digital Marketing</a></li>
+                                            <li><a href="course-details.html">Cybersecurity Fundamentals</a></li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                                <div class="sf-submit">
+                                    <input type="submit" value="Search Course">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HERO SECTION -->
+    <section class="seminar-hero">
+        <div class="hero-content">
+            <div class="hero-badge">🎓 Educational Excellence</div>
+            <h1>Seminar 2025</h1>
+            <p>Transform Your Future with Expert Knowledge & Networking</p>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">Expected Attendees</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">🎤</div>
+                        <div class="stat-number" data-target="25">0</div>
+                        <div class="stat-label">Expert Speakers</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-number" data-target="15">0</div>
+                        <div class="stat-label">Workshop Sessions</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-number" data-target="3">0</div>
+                        <div class="stat-label">Days Event</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED SEMINAR -->
+    <section class="featured-seminar">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured <span>Seminar Event</span></h2>
+                <p>Join us for an inspiring educational experience with industry leaders and experts</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="seminar-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800" alt="Seminar">
+                        <div class="seminar-badge">FREE EVENT</div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="seminar-content">
+                        <h3>Future of Technology in Education</h3>
+                        <p>
+                            Discover how emerging technologies are revolutionizing the education sector. Learn from industry pioneers about AI, VR, and digital transformation strategies that are shaping the future of learning.
+                        </p>
+                        <div class="seminar-details">
+                            <div class="detail-item">
+                                <div class="detail-icon">📅</div>
+                                <div class="detail-info">
+                                    <strong>DATE</strong>
+                                    <span>Jan 01, 2025</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">🕐</div>
+                                <div class="detail-info">
+                                    <strong>TIME</strong>
+                                    <span>02:00 PM GMT</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">📍</div>
+                                <div class="detail-info">
+                                    <strong>LOCATION</strong>
+                                    <span>Illinois, United States</span>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <div class="detail-icon">💡</div>
+                                <div class="detail-info">
+                                    <strong>TOPIC</strong>
+                                    <span>Future Technology</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ORIGINAL SEMINAR FORM SECTION (Your Code - Preserved) -->
+    <section class="c-all p-semi">
+        <div class="semi-inn">
+            <div class="semi-com semi-left">
+                <div class="all-title quote-title qu-new semi-text">
+                    <h2>Seminar 2025</h2>
+                    <p>Fusce purus mauris, blandit vitae purus eget, viverra volutpat nibh. Nam in elementum nisi, a placerat nisi. Quisque ullamcorper magna in odio rhoncus semper.Sed nec ultricies velit. Aliquam non massa id enim ultrices aliquet a ac tortor.</p>
+                    <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+                    <div class="semi-deta">
+                        <ul>
+                            <li>DATE:<span>Jan 01, 2025</span></li>
+                            <li>Time:<span>02:00 PM GMT</span></li>
+                            <li>Topic:<span>Feature Technology</span></li>
+                            <li>Location:<span>illinois, united states</span></li>
+                        </ul>
+                    </div>
+                    <!-- <p class="help-line">Join this for free!</p> -->
+                </div>
+            </div>
+            <div class="semi-com semi-right">
+                <div class="n-form-com semi-form">
+                    <div class="col s12">
+                        <form class="form-horizontal">
+                            <div class="form-group">
+                                <div class="col-md-12">
+                                    <input type="text" class="form-control" placeholder="Name" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="col-md-12">
+                                    <input type="number" class="form-control" placeholder="Phone number" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="col-md-12">
+                                    <input type="email" class="form-control" placeholder="Email id" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="col-md-12">
+                                    <input type="text" class="form-control" placeholder="City">
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <div class="col-md-12">
+                                    <input type="text" class="form-control" placeholder="Country">
+                                </div>
+                            </div>
+                            <div class="form-group mar-bot-0">
+                                <div class="col-md-12">
+                                    <input type="submit" value="APPLY NOW" class="light-btn">
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- UPCOMING SEMINARS -->
+    <section class="upcoming-seminars">
+        <div class="container">
+            <div class="section-title">
+                <h2>Upcoming <span>Seminars</span></h2>
+                <p>Explore our calendar of educational events and workshops</p>
+            </div>
+            <div class="seminar-grid">
+                <div class="seminar-card">
+                    <div class="seminar-card-image">
+                        <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=600" alt="AI Workshop">
+                        <div class="seminar-date-badge">
+                            <span class="day">15</span>
+                            <span class="month">JAN</span>
+                        </div>
+                    </div>
+                    <div class="seminar-card-content">
+                        <h4>Artificial Intelligence in Modern Education</h4>
+                        <p>Explore how AI is transforming teaching methods and student learning experiences in educational institutions.</p>
+                        <div class="seminar-meta">
+                            <div class="seminar-time">
+                                🕐 10:00 AM - 4:00 PM
+                            </div>
+                            <a href="#" class="register-btn">Register</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="seminar-card">
+                    <div class="seminar-card-image">
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=600" alt="Digital Learning">
+                        <div class="seminar-date-badge">
+                            <span class="day">22</span>
+                            <span class="month">JAN</span>
+                        </div>
+                    </div>
+                    <div class="seminar-card-content">
+                        <h4>Digital Learning Strategies for 2025</h4>
+                        <p>Learn effective digital teaching strategies and tools to enhance online and hybrid learning environments.</p>
+                        <div class="seminar-meta">
+                            <div class="seminar-time">
+                                🕐 2:00 PM - 6:00 PM
+                            </div>
+                            <a href="#" class="register-btn">Register</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="seminar-card">
+                    <div class="seminar-card-image">
+                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=600" alt="Career Development">
+                        <div class="seminar-date-badge">
+                            <span class="day">28</span>
+                            <span class="month">JAN</span>
+                        </div>
+                    </div>
+                    <div class="seminar-card-content">
+                        <h4>Career Development & Placement Workshop</h4>
+                        <p>Master interview techniques, resume building, and professional networking for successful career launch.</p>
+                        <div class="seminar-meta">
+                            <div class="seminar-time">
+                                🕐 9:00 AM - 5:00 PM
+                            </div>
+                            <a href="#" class="register-btn">Register</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="seminar-card">
+                    <div class="seminar-card-image">
+                        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600" alt="Research">
+                        <div class="seminar-date-badge">
+                            <span class="day">05</span>
+                            <span class="month">FEB</span>
+                        </div>
+                    </div>
+                    <div class="seminar-card-content">
+                        <h4>Research Methodology & Academic Writing</h4>
+                        <p>Comprehensive workshop on conducting research, analyzing data, and publishing academic papers.</p>
+                        <div class="seminar-meta">
+                            <div class="seminar-time">
+                                🕐 11:00 AM - 3:00 PM
+                            </div>
+                            <a href="#" class="register-btn">Register</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="seminar-card">
+                    <div class="seminar-card-image">
+                        <img src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?w=600" alt="Leadership">
+                        <div class="seminar-date-badge">
+                            <span class="day">12</span>
+                            <span class="month">FEB</span>
+                        </div>
+                    </div>
+                    <div class="seminar-card-content">
+                        <h4>Leadership & Entrepreneurship Summit</h4>
+                        <p>Connect with successful entrepreneurs and develop leadership skills for business innovation.</p>
+                        <div class="seminar-meta">
+                            <div class="seminar-time">
+                                🕐 1:00 PM - 7:00 PM
+                            </div>
+                            <a href="#" class="register-btn">Register</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="seminar-card">
+                    <div class="seminar-card-image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=600" alt="Innovation">
+                        <div class="seminar-date-badge">
+                            <span class="day">20</span>
+                            <span class="month">FEB</span>
+                        </div>
+                    </div>
+                    <div class="seminar-card-content">
+                        <h4>Innovation & Design Thinking Workshop</h4>
+                        <p>Learn creative problem-solving techniques and design thinking methodologies for innovation.</p>
+                        <div class="seminar-meta">
+                            <div class="seminar-time">
+                                🕐 10:00 AM - 4:00 PM
+                            </div>
+                            <a href="#" class="register-btn">Register</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPEAKERS SECTION -->
+    <section class="speakers-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured <span>Speakers</span></h2>
+                <p>Learn from industry experts and thought leaders</p>
+            </div>
+            <div class="speakers-grid">
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://i.pravatar.cc/300?img=12" alt="Speaker">
+                    </div>
+                    <h4>Dr. James Anderson</h4>
+                    <p>AI & Machine Learning Expert</p>
+                    <div class="speaker-bio">
+                        15+ years of experience in artificial intelligence and educational technology innovation.
+                    </div>
+                </div>
+
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://i.pravatar.cc/300?img=5" alt="Speaker">
+                    </div>
+                    <h4>Prof. Sarah Mitchell</h4>
+                    <p>Digital Learning Strategist</p>
+                    <div class="speaker-bio">
+                        Pioneer in online education platforms and hybrid learning methodologies.
+                    </div>
+                </div>
+
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://i.pravatar.cc/300?img=33" alt="Speaker">
+                    </div>
+                    <h4>David Chen</h4>
+                    <p>Entrepreneur & Mentor</p>
+                    <div class="speaker-bio">
+                        Founder of 3 successful EdTech startups, passionate about student innovation.
+                    </div>
+                </div>
+
+                <div class="speaker-card">
+                    <div class="speaker-image">
+                        <img src="https://i.pravatar.cc/300?img=10" alt="Speaker">
+                    </div>
+                    <h4>Dr. Emily Roberts</h4>
+                    <p>Research Methodology Expert</p>
+                    <div class="speaker-bio">
+                        Published author with 50+ research papers in educational psychology.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BOOK COURSE SECTION -->
+    <section>
+        <div class="full-bot-book">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-2 bb-img">
+                        <img src="images/3.png" alt="">
+                    </div>
+                    <div class="col-md-7 bb-text">
+                        <h4>therefore always free from repetition</h4>
+                        <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour</p>
+                    </div>
+                    <div class="col-md-3 bb-link">
+                        <a href="course-details.html">Book This Course</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Logo Section -->
+                <div class="footer-logo-section">
+                    <a href="#" class="footer-logo">
+                        <img id="logic" src="./images/logic.png" alt="B2B Website Logo" class="site-logo">
+                    </a>
+                    <p class="footer-description">
+                        PrebuiltUI is a growing collection of beautifully designed, production-ready Tailwind CSS UI components.
+                    </p>
+                </div>
+
+                <!-- Important Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Important Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Home</a>
+                        <a href="#" class="footer-link">About</a>
+                        <a href="#" class="footer-link">Portfolio</a>
+                        <a href="#" class="footer-link">Contact</a>
+                        <a href="#" class="footer-link">FAQ</a>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Social Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Twitter</a>
+                        <a href="#" class="footer-link">Instagram</a>
+                        <a href="#" class="footer-link">Youtube</a>
+                        <a href="#" class="footer-link">Linkedin</a>
+                    </div>
+                </div>
+
+                <!-- Subscribe Section -->
+                <div class="footer-subscribe-section">
+                    <h3 class="footer-section-title">Subscribe for news</h3>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Enter your email.." class="subscribe-input" required>
+                        <button type="submit" class="subscribe-button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">@copy 2025</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="js/main.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/custom.js"></script>
+    
+    <script>
+        // Counter Animation
+        const animateCounter = (element) => {
+            const target = parseInt(element.getAttribute('data-target'));
+            const duration = 2000;
+            const increment = target / (duration / 16);
+            let current = 0;
+
+            const updateCounter = () => {
+                current += increment;
+                if (current < target) {
+                    element.textContent = Math.floor(current);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            };
+
+            updateCounter();
+        };
+
+        // Intersection Observer for counters
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        if (counter.textContent === '0') {
+                            animateCounter(counter);
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const statsSection = document.querySelector('.stats-section');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Card animation on scroll
+        const cardObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.seminar-card, .speaker-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(20px)';
+            card.style.transition = 'all 0.6s ease';
+            cardObserver.observe(card);
+        });
+
+        // Form submission handler
+        const forms = document.querySelectorAll('form');
+        forms.forEach(form => {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Thank you for registering! We will contact you soon with further details.');
+                this.reset();
+            });
+        });
+
+        // Smooth scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Subscribe form handler
+        document.querySelector('.subscribe-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.querySelector('.subscribe-input').value;
+            alert('Thank you for subscribing with: ' + email);
+            this.reset();
+        });
+    </script>
+</body>
+</html>

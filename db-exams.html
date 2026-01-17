@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from rn53themes.net/themes/demo/education-master/db-exams.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 12 Jan 2026 09:34:16 GMT -->
+<head>
+    <title>Education</title>
+    <!-- META TAGS -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Education master is one of the best educational html template, it's suitable for all education websites like university,college,school,online education,tution center,distance education,computer education">
+    <meta name="keyword" content="education html template, university template, college template, school template, online education template, tution center template">
+    <!-- FAV ICON(BROWSER TAB ICON) -->
+   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+    <!-- FONTAWESOME ICONS -->
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <!-- ALL CSS FILES -->
+    <link href="css/bootstrap.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <!-- RESPONSIVE.CSS ONLY FOR MOBILE AND TABLET VIEWS -->
+    <link href="css/style-mob.css" rel="stylesheet" />
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+	<script src="js/html5shiv.js"></script>
+	<script src="js/respond.min.js"></script>
+	<![endif]-->
+</head>
+
+<style>
+    
+.footer {
+            background-color: #000000;
+            padding: 3rem 1rem 61%;
+        }
+
+        .footer-container {
+            width: 100%;
+            max-width: 80rem;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 3rem 2rem;
+        }
+
+        img#logic {
+    width: 32%;
+    border-radius: 24%;
+}
+        /* Logo Section */
+        .footer-logo-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-logo {
+            display: inline-block;
+        }
+
+        .footer-divider {
+            width: 100%;
+            max-width: 13rem;
+            height: 1px;
+            margin-top: 2rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-description {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 1.5rem;
+            max-width: 32rem;
+            line-height: 1.625;
+        }
+
+        /* Links Sections */
+        .footer-links-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-section-title {
+            font-size: 0.875rem;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .footer-link {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #ffffff;
+        }
+
+        /* Subscribe Section */
+        .footer-subscribe-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .subscribe-form {
+            display: flex;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            gap: 0.5rem;
+            height: 3.25rem;
+            max-width: 20rem;
+            width: 100%;
+            border-radius: 9999px;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        .subscribe-input {
+            width: 100%;
+            height: 100%;
+            padding-left: 1.5rem;
+            outline: none;
+            font-size: 0.875rem;
+            background-color: transparent;
+            color: #ffffff;
+            border: none;
+        }
+
+        .subscribe-input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.75rem;
+        }
+
+        .subscribe-button {
+            background: linear-gradient(to bottom, #5623D8, #7B53E2);
+            width: 14rem;
+            height: 2.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            color: #ffffff;
+            cursor: pointer;
+            margin-right: 0.375rem;
+            border: none;
+            transition: transform 0.2s;
+        }
+
+        .subscribe-button:active {
+            transform: scale(0.95);
+        }
+
+        /* Bottom Section */
+        .footer-bottom-divider {
+            width: 100%;
+            height: 1px;
+            margin-top: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .footer-copyright {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .footer-legal-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .footer-legal-link {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-legal-link:hover {
+            color: #ffffff;
+        }
+
+        .footer-separator {
+            width: 1px;
+            height: 1rem;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Responsive Styles */
+        @media (min-width: 768px) {
+            .footer {
+                padding: 3rem 1.5rem;
+            }
+
+            .footer-logo-section,
+            .footer-links-section,
+            .footer-subscribe-section {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-logo-section {
+                width: 45%;
+            }
+
+            .footer-links-section {
+                width: 45%;
+            }
+
+            .footer-subscribe-section {
+                width: 45%;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer {
+                padding: 3rem 2rem;
+            }
+
+            .footer-logo-section {
+                width: 35%;
+            }
+
+            .footer-links-section {
+                width: 15%;
+            }
+
+            .footer-subscribe-section {
+                width: 25%;
+            }
+        }
+</style>
+
+<body>
+
+    <!-- MOBILE MENU -->
+   <section>
+            <div class="ed-mob-menu">
+                <div class="ed-mob-menu-con">
+                    <div class="ed-mm-left">
+                        <div class="wed-logo">
+                            <a href="index.html"><img src="images/12.png" alt="" /></a>
+                        </div>
+                    </div>
+                    <div class="ed-mm-right">
+                        <div class="ed-mm-menu">
+                            <a href="#!" class="ed-micon">
+                                <i class="fab fa-bars"></i>
+                            </a>
+                            <div class="ed-mm-inn">
+                                <a href="#!" class="ed-mi-close">
+                                    <i class="fab fa-times"></i>
+                                </a>
+                                <h4>All Courses</h4>
+                               
+                                <h4>User Account</h4>
+                                <ul>
+                                    <li>
+                                        <a href="Sign.html" data-bs-toggle="modal" >Sign In</a>
+                                    </li>
+                                    <li>
+                                        <a href="register.html" >Register</a>
+                                    </li>
+                                </ul>
+                                <h4>All Pages</h4>
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="about.html">About us</a>
+                                    </li>
+                                    <li>
+                                        <a href="admission.html">Admission</a>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="course-details.html">Course details</a>
+                                    </li>
+                                    <li>
+                                        <a href="awards.html">Awards</a>
+                                    </li>
+                                    <li>
+                                        <a href="seminar.html">Seminar</a>
+                                    </li>
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-details.html">Event details</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-register.html">Event register</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                                <h4>User Profile</h4>
+                                <ul>
+                                    <li>
+                                        <a href="dashboard.html">User profile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-courses.html">Courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-exams.html">Exams</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-profile.html">Prfile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-time-line.html">Time line</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!--HEADER SECTION-->
+    <section>
+        <!-- TOP BAR -->
+        <div class="ed-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="ed-com-t1-left">
+                            <ul>
+                                <li><a href="#">📍 Address
+Lake Road, Suite 180
+Farmington Hills, Michigan, U.S.A.</a>
+                                </li>
+                                <li><a href="#">Phone: +101-1231-1231</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-right">
+                            <ul>
+                                <li><a href="Sign.html" data-bs-toggle="modal" data-bs-target="#modal1">Sign In</a>
+                                </li>
+                                <li><a href="register.html" data-bs-toggle="modal" data-bs-target="#modal2">Sign Up</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-social">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook" ></i></a>
+                                </li>
+                                <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                                </li>
+                                <li><a href="#"><i class="fab fa-x-twitter" ></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LOGO AND MENU SECTION -->
+       <div class="top-logo" data-spy="affix" data-offset-top="250">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="wed-logo">
+                                <a href="index.html"><img src="images/12.png" alt="" ></a>
+                            </div>
+                            <div class="main-menu">
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li class="about-menu">
+                                        <a href="about.html" class="mm-arr">About us</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="about-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay menu-about" href="admission.html">
+                                                                <img src="images/h-about.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s2">
+                                                        <p>Want to change the world? At Berkeley we’re doing just that. When you join the Golden Bear community, you’re part of an institution that shifts the global conversation every single day.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s3">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="all-courses.html">All Courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="course-details.html">Course details</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="about.html">About</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="admission.html">Admission</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="awards.html">Awards</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s4">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="dashboard.html">Student profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-courses.html">Dashboard courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-exams.html">Dashboard exams</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-profile.html">Dashboard profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-time-line.html">Dashboard timeline</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="admi-menu">
+                                        <a href="#" class="mm-arr">Admission</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="admi-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="about.html">
+                                                                <img src="images/h-about1.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="admission.html">
+                                                                <img src="images/h-adm1.jpg" alt="">
+                                                                <span>Admission</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="admission.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="awards.html">
+                                                                <img src="images/h-cam1.jpg" alt="">
+                                                                <span>History & awards</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="awards.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s4">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="seminar.html">
+                                                                <img src="images/h-res1.jpg" alt="">
+                                                                <span>Seminar 2025</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="seminar.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All Courses</a>
+                                    </li>
+                                    <!--<li><a class='dropdown-button ed-sub-menu' href='#' data-activates='dropdown1'>Courses</a></li>-->
+                                   
+                                    
+
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="dashboard.html">Student</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="all-drop-down-menu"></div>
+                    </div>
+                </div>
+            </div>
+        <div class="search-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="search-form">
+                            <form>
+                                <div class="sf-type">
+                                    <div class="sf-input">
+                                        <input type="text" id="sf-box" placeholder="Search course and discount courses">
+                                    </div>
+                                    <div class="sf-list">
+                                        <ul>
+                                            <li><a href="online-course-details.html">Accounting/Finance</a></li>
+                                            <li><a href="online-course-details.html">civil engineering</a></li>
+                                            <li><a href="online-course-details.html">Art/Design</a></li>
+                                            <li><a href="online-course-details.html">Marine Engineering</a></li>
+                                            <li><a href="online-course-details.html">Business Management</a></li>
+                                            <li><a href="online-course-details.html">Journalism/Writing</a></li>
+                                            <li><a href="online-course-details.html">Physical Education</a></li>
+                                            <li><a href="online-course-details.html">Political Science</a></li>
+                                            <li><a href="online-course-details.html">Sciences</a></li>
+                                            <li><a href="online-course-details.html">Statistics</a></li>
+                                            <li><a href="online-course-details.html">Web Design/Development</a></li>
+                                            <li><a href="online-course-details.html">SEO</a></li>
+                                            <li><a href="online-course-details.html">Google Business</a></li>
+                                            <li><a href="online-course-details.html">Graphics Design</a></li>
+                                            <li><a href="online-course-details.html">Networking Courses</a></li>
+                                            <li><a href="online-course-details.html">Information technology</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="sf-submit">
+                                    <input type="submit" value="Search Course">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--END HEADER SECTION-->
+
+
+    <!--SECTION START-->
+    <section>
+        <div class="pro-cover">
+        </div>
+        <div class="pro-menu">
+            <div class="container">
+                <div class="col-md-12 col-lg-9 offset-lg-3">
+                    <ul>
+                        <li><a href="dashboard.html">My Dashboard</a></li>
+                        <li><a href="db-profile.html">Profile</a></li>
+                        <li><a href="db-courses.html">Courses</a></li>
+                        <li><a href="db-exams.html" class="pro-act">Exams</a></li>
+                        <li><a href="db-time-line.html">Time Line</a></li>
+                         
+                         <li><a href="result.html">Result</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="stu-db">
+            <div class="container pg-inn">
+                <div class="row">
+                <div class="col-md-3">
+                    <div class="pro-user">
+                        <img src="https://i.pinimg.com/736x/7e/46/c6/7e46c6d2798eff446b365c5246f4c9ca.jpg" alt="user">
+                    </div>
+                    <div class="pro-user-bio">
+                        <ul>
+                            <li>
+                                <h4>Emily Jessica</h4>
+                            </li>
+                            <li>Student Id: ST17241</li>
+                            <li><a href="#!"><i class="fab fa-facebook"></i> Facebook: my sample</a></li>
+                            <li><a href="#!"><i class="fab fa-google-plus"></i> Google: my sample</a></li>
+                            <li><a href="#!"><i class="fab fa-twitter"></i> Twitter: my sample</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-9">
+                    <div class="udb">
+                        <div class="udb-sec udb-time">
+                            <h4><img src="images/icon/db5.png" alt="" /> Exam Details</h4>
+                            <p>The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using 'Content here, content here', making it look like readable English.</p>
+                            <div class="tour_head1 udb-time-line days">
+                                <ul>
+                                    <li class="l-info-pack-plac"> <i class="fab fa-clock-o" ></i>
+                                        <div class="sdb-cl-tim">
+                                            <div class="sdb-cl-day">
+                                                <h5>Exam 01</h5>
+                                                <span>Start date: 10Sep 2025</span>
+                                            </div>
+                                            <div class="sdb-cl-class">
+                                                <ul>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim tooltipped" data-position="top" data-delay="50" data-tooltip="Exam timing">
+                                                            <span>10:00 am</span>
+                                                            <span>01:15 pm</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name tooltipped" data-position="top" data-delay="50" data-tooltip="Exam name and status">
+                                                            <h5>Software Testing <span>John Smith</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim tooltipped" data-position="top" data-delay="50" data-tooltip="Exam timing">
+                                                            <span>10:15 am</span>
+                                                            <span>11:00 am</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name tooltipped" data-position="top" data-delay="50" data-tooltip="Exam name and status">
+                                                            <h5>Mechanical Design Classes <span>Stephanie</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim">
+                                                            <span>11:00 am</span>
+                                                            <span>11:45 am</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name sdb-cl-class-name-lev">
+                                                            <h5>Board Exam Training Classes <span>Matthew</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="l-info-pack-plac"> <i class="fab fa-clock-o" ></i>
+                                        <div class="sdb-cl-tim">
+                                            <div class="sdb-cl-day">
+                                                <h5>Exam 02</h5>
+                                                <span>Start date: 24Nov 2025</span>
+                                            </div>
+                                            <div class="sdb-cl-class">
+                                                <ul>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim tooltipped" data-position="top" data-delay="50" data-tooltip="Exam timing">
+                                                            <span>9:30 am</span>
+                                                            <span>10:15 am</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name tooltipped" data-position="top" data-delay="50" data-tooltip="Exam name and status">
+                                                            <h5>Agriculture <span>John Smith</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim">
+                                                            <span>10:15 am</span>
+                                                            <span>11:00 am</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name">
+                                                            <h5>Google Product Training <span>Stephanie</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim">
+                                                            <span>11:00 am</span>
+                                                            <span>11:45 am</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name sdb-cl-class-name-lev">
+                                                            <h5>Web Design & Development <span>Matthew</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="l-info-pack-plac"> <i class="fab fa-clock-o" ></i>
+                                        <div class="sdb-cl-tim">
+                                            <div class="sdb-cl-day">
+                                                <h5>Exam 03</h5>
+                                                <span>Start date: 18Dec 2025</span>
+                                            </div>
+                                            <div class="sdb-cl-class">
+                                                <ul>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim">
+                                                            <span>9:30 am</span>
+                                                            <span>10:15 am</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name">
+                                                            <h5>Software Testing <span>John Smith</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim">
+                                                            <span>10:15 am</span>
+                                                            <span>11:00 am</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name">
+                                                            <h5>Mechanical Design Classes <span>Stephanie</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="sdb-cl-class-tim">
+                                                            <span>11:00 am</span>
+                                                            <span>11:45 am</span>
+                                                        </div>
+                                                        <div class="sdb-cl-class-name sdb-cl-class-name-lev">
+                                                            <h5>Board Exam Training Classes <span>Matthew</span></h5>
+                                                            <span class="sdn-hall-na">Apj Hall 112</span>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="l-info-pack-plac"> <i class="fab fa-clock-o" ></i>
+                                        <h4><span>Holiday: </span> Thursday </h4>
+                                        <p>After breakfast, proceed for tour of Dubai city. Visit Jumeirah Mosque, World Trade Centre, Palaces and Dubai Museum. Enjoy your overnight stay at the hotel.In the evening, enjoy a tasty dinner on the Dhow cruise.
+                                            Later, head back to the hotel for a comfortable overnight stay.</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+    <!--SECTION END-->
+
+
+    <!--SECTION START-->
+    <section>
+        <div class="full-bot-book">
+            <div class="container">
+                <div class="row">
+                                     <div class="col-md-2 bb-img">
+                            <img src="images/3.png" alt="">
+                        </div>
+                        <div class="col-md-7 bb-text">
+                            <h4>therefore always free from repetition</h4>
+                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour</p>
+                        </div>
+                        <div class="col-md-3 bb-link">
+                            <a href="course-details.html">Book This Course</a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <!-- Logo Section -->
+                <div class="footer-logo-section">
+                    <a href="#" class="footer-logo" >
+                        <img  id="logic" src="./images/logic.png" alt="B2B Website Logo" class="site-logo">
+
+                    </a>
+                    <div class="footer-divider"></div>
+                    <p class="footer-description">
+                        PrebuiltUI is a growing collection of beautifully designed, production-ready Tailwind CSS UI components.
+                    </p>
+                </div>
+
+                <!-- Important Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Important Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Home</a>
+                        <a href="#" class="footer-link">About</a>
+                        <a href="#" class="footer-link">Portfolio</a>
+                        <a href="#" class="footer-link">Contact</a>
+                        <a href="#" class="footer-link">FAQ</a>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Social Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Twitter</a>
+                        <a href="#" class="footer-link">Instagram</a>
+                        <a href="#" class="footer-link">Youtube</a>
+                        <a href="#" class="footer-link">Linkedin</a>
+                    </div>
+                </div>
+
+                <!-- Subscribe Section -->
+                <div class="footer-subscribe-section">
+                    <h3 class="footer-section-title">Subscribe for news</h3>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Enter your email.." class="subscribe-input" required />
+                        <button type="submit" class="subscribe-button">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">@copy 2025</p>
+                <div class="footer-legal-links">
+                    <a href="#" class="footer-legal-link">Terms & Conditions</a>
+                    <div class="footer-separator"></div>
+                    <a href="#" class="footer-legal-link">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!--Import jQuery before materialize.js-->
+    <script src="js/main.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/custom.js"></script>
+</body>
+
+
+<!-- Mirrored from rn53themes.net/themes/demo/education-master/db-exams.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 12 Jan 2026 09:34:16 GMT -->
+</html>

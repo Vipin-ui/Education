@@ -1,0 +1,1709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Admission - Education Master</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Apply for admission to our educational programs">
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style-mob.css">
+    
+    <style>
+
+
+
+.footer {
+            background-color: #000000;
+            padding: 3rem 1rem 61%;
+        }
+
+        .footer-container {
+            width: 100%;
+            max-width: 80rem;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 3rem 2rem;
+        }
+
+        img#logic {
+    width: 32%;
+    border-radius: 24%;
+}
+        /* Logo Section */
+        .footer-logo-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-logo {
+            display: inline-block;
+        }
+
+        .footer-divider {
+            width: 100%;
+            max-width: 13rem;
+            height: 1px;
+            margin-top: 2rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-description {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 1.5rem;
+            max-width: 32rem;
+            line-height: 1.625;
+        }
+
+        /* Links Sections */
+        .footer-links-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-section-title {
+            font-size: 0.875rem;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .footer-link {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #ffffff;
+        }
+
+        /* Subscribe Section */
+        .footer-subscribe-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .subscribe-form {
+            display: flex;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            gap: 0.5rem;
+            height: 3.25rem;
+            max-width: 20rem;
+            width: 100%;
+            border-radius: 9999px;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        .subscribe-input {
+            width: 100%;
+            height: 100%;
+            padding-left: 1.5rem;
+            outline: none;
+            font-size: 0.875rem;
+            background-color: transparent;
+            color: #ffffff;
+            border: none;
+        }
+
+        .subscribe-input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.75rem;
+        }
+
+        .subscribe-button {
+            background: linear-gradient(to bottom, #5623D8, #7B53E2);
+            width: 14rem;
+            height: 2.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            color: #ffffff;
+            cursor: pointer;
+            margin-right: 0.375rem;
+            border: none;
+            transition: transform 0.2s;
+        }
+
+        .subscribe-button:active {
+            transform: scale(0.95);
+        }
+
+        /* Bottom Section */
+        .footer-bottom-divider {
+            width: 100%;
+            height: 1px;
+            margin-top: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .footer-copyright {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .footer-legal-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .footer-legal-link {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-legal-link:hover {
+            color: #ffffff;
+        }
+
+        .footer-separator {
+            width: 1px;
+            height: 1rem;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Responsive Styles */
+        @media (min-width: 768px) {
+            .footer {
+                padding: 3rem 1.5rem;
+            }
+
+            .footer-logo-section,
+            .footer-links-section,
+            .footer-subscribe-section {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-logo-section {
+                width: 45%;
+            }
+
+            .footer-links-section {
+                width: 45%;
+            }
+
+            .footer-subscribe-section {
+                width: 45%;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer {
+                padding: 3rem 2rem;
+            }
+
+            .footer-logo-section {
+                width: 35%;
+            }
+
+            .footer-links-section {
+                width: 15%;
+            }
+
+            .footer-subscribe-section {
+                width: 25%;
+            }
+        } 
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+            background: #f8f9fa;
+        }
+
+        /* Hero Section with Animation */
+        .admission-hero {
+            position: relative;
+            height: 60vh;
+            background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);  
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .admission-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1200') center/cover;
+            opacity: 0.2;
+            animation: zoomIn 20s ease-in-out infinite alternate;
+        }
+
+        @keyframes zoomIn {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.1); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: white;
+            padding: 0 20px;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-content h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero-content p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .breadcrumb-custom {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            font-size: 1rem;
+        }
+
+        .breadcrumb-custom a {
+            color: #ffd700;
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .breadcrumb-custom a:hover {
+            opacity: 0.8;
+        }
+
+        /* Stats Section with Counter Animation */
+        .stats-section {
+            background: white;
+            padding: 60px 0;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.1);
+            margin-top: -50px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 30px 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .stat-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 1rem;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Why Choose Us Section */
+        .why-choose-section {
+            padding: 80px 0;
+            background: linear-gradient(to bottom, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .section-title h2 span {
+            color: #667eea;
+        }
+
+        .section-title p {
+            color: #666;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 5px;
+            height: 0;
+            background: linear-gradient(to bottom, #667eea, #764ba2);
+            transition: height 0.3s ease;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
+        }
+
+        .feature-card:hover::before {
+            height: 100%;
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 25px;
+            font-size: 2rem;
+            color: white;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-card:hover .feature-icon {
+            transform: rotateY(360deg);
+        }
+
+        .feature-card h4 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .feature-card p {
+            color: #666;
+            line-height: 1.7;
+            margin-bottom: 0;
+        }
+
+        /* Admission Process Timeline */
+        .process-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 0;
+        }
+
+        .timeline::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            background: linear-gradient(to bottom, #667eea, #764ba2);
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            margin-left: -2px;
+        }
+
+        .timeline-item {
+            padding: 20px 40px;
+            position: relative;
+            background-color: inherit;
+            width: 50%;
+            animation: slideIn 0.6s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-item::after {
+            content: '';
+            position: absolute;
+            width: 25px;
+            height: 25px;
+            right: -13px;
+            background: white;
+            border: 4px solid #667eea;
+            top: 30px;
+            border-radius: 50%;
+            z-index: 1;
+        }
+
+        .timeline-item:nth-child(even)::after {
+            left: -13px;
+        }
+
+        .timeline-content {
+            padding: 30px;
+            background: white;
+            position: relative;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .timeline-content:hover {
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+            transform: scale(1.02);
+        }
+
+        .timeline-number {
+            position: absolute;
+            top: -15px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .timeline-content h3 {
+            font-size: 1.5rem;
+            color: #333;
+            margin-bottom: 15px;
+            margin-top: 20px;
+        }
+
+        .timeline-content p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Admission Form Section */
+        .c-all.h-quote {
+            padding: 80px 0;
+            background: #a6b8c9;
+        }
+
+        .quote-title {
+            /* padding: 40px; */
+        }
+
+        .quote-title h2 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        .quote-title p {
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .help-line {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.2rem;
+            color: #333;
+            font-weight: 600;
+            margin-top: 30px;
+        }
+
+        .help-line span {
+            color: #0c0c0c;
+            font-size: 1.5rem;
+            margin-top: -7%;
+        }
+
+        .help-arrow {
+            display: inline-block;
+            margin-left: 15px;
+            font-size: 1.5rem;
+            color: #667eea;
+        }
+
+        .help-arrow.pulse {
+            animation: bounce 2s ease-in-out infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(0); }
+            50% { transform: translateX(10px); }
+        }
+
+        .admiss-form {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+        .admiss-form .form-control,
+        .admiss-form .form-select {
+            /* paddng: 15px; */
+            border: 2px solid #e9ecef;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .admiss-form .form-control:focus,
+        .admiss-form .form-select:focus {
+            border-color: #667eea;
+            box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+            outline: none;
+        }
+
+        .admiss-form label {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .light-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            padding: 15px 50px;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .light-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Testimonials Section */
+        .testimonials-section {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .testimonial-card {
+            background: #f8f9fa;
+            padding: 40px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 30px;
+            font-size: 5rem;
+            color: #667eea;
+            opacity: 0.2;
+            font-family: Georgia, serif;
+        }
+
+        .testimonial-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .testimonial-text {
+            font-size: 1.1rem;
+            color: #666;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .author-image {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #667eea;
+        }
+
+        .author-info h5 {
+            margin: 0;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .author-info p {
+            margin: 0;
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        /* FAQ Section */
+        .faq-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .accordion-item {
+            background: white;
+            border: none;
+            border-radius: 15px !important;
+            margin-bottom: 20px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .accordion-button {
+            background: white;
+            color: #333;
+            font-size: 1.2rem;
+            font-weight: 600;
+            padding: 25px 30px;
+            border: none;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .accordion-button:focus {
+            box-shadow: none;
+            border: none;
+        }
+
+        .accordion-body {
+            padding: 25px 30px;
+            color: #666;
+            line-height: 1.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+
+            .hero-content p {
+                font-size: 1rem;
+            }
+
+            .admission-hero {
+                height: 50vh;
+            }
+
+            .timeline::after {
+                left: 31px;
+            }
+
+            .timeline-item {
+                width: 100%;
+                padding-left: 70px;
+                padding-right: 25px;
+                left: 0 !important;
+            }
+
+            .timeline-item::after {
+                left: 18px !important;
+            }
+
+            .stat-card {
+                margin-bottom: 30px;
+            }
+
+            .feature-card {
+                margin-bottom: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- MOBILE MENU -->
+   
+    <section>
+            <div class="ed-mob-menu">
+                <div class="ed-mob-menu-con">
+                    <div class="ed-mm-left">
+                        <div class="wed-logo">
+                            <a href="index.html"><img src="images/12.png" alt="" /></a>
+                        </div>
+                    </div>
+                    <div class="ed-mm-right">
+                        <div class="ed-mm-menu">
+                            <a href="#!" class="ed-micon">
+                                <i class="fab fa-bars"></i>
+                            </a>
+                            <div class="ed-mm-inn">
+                                <a href="#!" class="ed-mi-close">
+                                    <i class="fab fa-times"></i>
+                                </a>
+                                <h4>All Courses</h4>
+                               
+                                <h4>User Account</h4>
+                                <ul>
+                                    <li>
+                                        <a href="Sign.html">Sign In</a>
+                                    </li>
+                                    <li>
+                                        <a href="register.html" >Register</a>
+                                    </li>
+                                </ul>
+                                <h4>All Pages</h4>
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="about.html">About us</a>
+                                    </li>
+                                    <li>
+                                        <a href="admission.html">Admission</a>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="course-details.html">Course details</a>
+                                    </li>
+                                    <li>
+                                        <a href="awards.html">Awards</a>
+                                    </li>
+                                    <li>
+                                        <a href="seminar.html">Seminar</a>
+                                    </li>
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-details.html">Event details</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-register.html">Event register</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                                <h4>User Profile</h4>
+                                <ul>
+                                    <li>
+                                        <a href="dashboard.html">User profile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-courses.html">Courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-exams.html">Exams</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-profile.html">Prfile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-time-line.html">Time line</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <section>
+        <!-- TOP BAR -->
+        <div class="ed-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="ed-com-t1-left">
+                            <ul>
+                                <li><a href="#">📍 Address
+                                        Lake Road, Suite 180
+                                        Farmington Hills, Michigan, U.S.A.
+                                    </a>
+                                </li>
+                                <li><a href="#">Phone: +101-1231-1231</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-right">
+                            <ul>
+                                <li><a href="Sign.html" >Sign In</a>
+                                </li>
+                                <li><a href="register.html">Sign Up</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-social">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook" ></i></a>
+                                </li>
+                                <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                                </li>
+                                <li><a href="#"><i class="fab fa-x-twitter" ></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LOGO AND MENU SECTION -->
+
+       <div class="top-logo" data-spy="affix" data-offset-top="250">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="wed-logo">
+                                <a href="index.html"><img src="images/12.png" alt="" ></a>
+                            </div>
+                            <div class="main-menu">
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li class="about-menu">
+                                        <a href="about.html" class="mm-arr">About us</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="about-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay menu-about" href="admission.html">
+                                                                <img src="images/h-about.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s2">
+                                                        <p>Want to change the world? At Berkeley we’re doing just that. When you join the Golden Bear community, you’re part of an institution that shifts the global conversation every single day.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s3">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="all-courses.html">All Courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="course-details.html">Course details</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="about.html">About</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="admission.html">Admission</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="awards.html">Awards</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s4">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="dashboard.html">Student profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-courses.html">Dashboard courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-exams.html">Dashboard exams</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-profile.html">Dashboard profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-time-line.html">Dashboard timeline</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="admi-menu">
+                                        <a href="#" class="mm-arr">Admission</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="admi-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="about.html">
+                                                                <img src="images/h-about1.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="admission.html">
+                                                                <img src="images/h-adm1.jpg" alt="">
+                                                                <span>Admission</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="admission.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="awards.html">
+                                                                <img src="images/h-cam1.jpg" alt="">
+                                                                <span>History & awards</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="awards.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s4">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="seminar.html">
+                                                                <img src="images/h-res1.jpg" alt="">
+                                                                <span>Seminar 2025</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="seminar.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All Courses</a>
+                                    </li>
+                                    <!--<li><a class='dropdown-button ed-sub-menu' href='#' data-activates='dropdown1'>Courses</a></li>-->
+                                   
+                                    
+
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="dashboard.html">Student</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="all-drop-down-menu"></div>
+                    </div>
+                </div>
+            </div>
+
+       
+        <div class="search-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="search-form">
+                            <form>
+                                <div class="sf-type">
+                                    <div class="sf-input">
+                                        <input type="text" id="sf-box" placeholder="Search course and discount courses">
+                                    </div>
+                                    <div class="sf-list">
+                                       <h4>Top Courses</h4>
+                                        <ul>
+                                            <li><a href="course-details.html">Web Development</a></li>
+                                            <li><a href="course-details.html">Data Science & Analytics</a></li>
+                                            <li><a href="course-details.html">Graphic Design & Digital Arts</a></li>
+                                            <li><a href="course-details.html">Artificial Intelligence & Machine Learning</a></li>
+                                            <li><a href="course-details.html">Business & Entrepreneurship</a></li>
+                                            <li><a href="course-details.html">Creative Writing & Journalism</a></li>
+                                            <li><a href="course-details.html">Digital Marketing</a></li>
+                                            <li><a href="course-details.html">Cybersecurity Fundamentals</a></li>
+                                        </ul>
+
+                                    </div>
+                                </div>
+                                <div class="sf-submit">
+                                    <input type="submit" value="Search Course">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- HERO SECTION -->
+    <section class="admission-hero">
+        <div class="hero-content">
+            <h1>Start Your Journey Today</h1>
+            <p>Join thousands of students pursuing their dreams with us</p>
+            <div class="breadcrumb-custom">
+                <a href="index.html">Home</a>
+                <span>•</span>
+                <span>Admission</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">🎓</div>
+                        <div class="stat-number" data-target="15000">0</div>
+                        <div class="stat-label">Students Enrolled</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">👨‍🏫</div>
+                        <div class="stat-number" data-target="500">0</div>
+                        <div class="stat-label">Expert Faculty</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">📚</div>
+                        <div class="stat-number" data-target="250">0</div>
+                        <div class="stat-label">Courses Available</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon">🏆</div>
+                        <div class="stat-number" data-target="98">0</div>
+                        <div class="stat-label">Success Rate %</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose <span>Our Institution?</span></h2>
+                <p>We provide world-class education with innovative teaching methods and state-of-the-art facilities</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌟</div>
+                        <h4>Quality Education</h4>
+                        <p>Industry-recognized programs designed by experts to ensure you gain the skills and knowledge needed for success in your chosen field.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">💼</div>
+                        <h4>Career Support</h4>
+                        <p>Comprehensive placement assistance with partnerships across 500+ companies to help launch your professional journey.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔬</div>
+                        <h4>Modern Facilities</h4>
+                        <p>State-of-the-art laboratories, libraries, and learning spaces equipped with the latest technology and resources.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌍</div>
+                        <h4>Global Exposure</h4>
+                        <p>International collaborations and exchange programs to broaden your horizons and global perspective.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h4>Innovation Hub</h4>
+                        <p>Access to innovation labs, incubation centers, and mentorship programs to transform your ideas into reality.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h4>Flexible Learning</h4>
+                        <p>Multiple learning modes including online, hybrid, and on-campus options to suit your lifestyle and goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMISSION PROCESS TIMELINE -->
+    <section class="process-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Admission <span>Process</span></h2>
+                <p>Follow these simple steps to begin your educational journey with us</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-number">1</div>
+                        <h3>Submit Application</h3>
+                        <p>Complete the online application form with your personal details, educational background, and course preferences. Ensure all information is accurate and complete.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-number">2</div>
+                        <h3>Document Verification</h3>
+                        <p>Upload required documents including academic transcripts, identification proof, and certificates. Our team will review and verify your submissions.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-number">3</div>
+                        <h3>Entrance Examination</h3>
+                        <p>Appear for our entrance test or submit standardized test scores. Some programs may require additional assessments or interviews.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-number">4</div>
+                        <h3>Interview Round</h3>
+                        <p>Participate in a personal interview with our academic counselors to discuss your goals, interests, and program suitability.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-number">5</div>
+                        <h3>Admission Offer</h3>
+                        <p>Receive your admission decision via email. Successful candidates will get detailed information about enrollment and next steps.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <div class="timeline-number">6</div>
+                        <h3>Complete Enrollment</h3>
+                        <p>Accept your offer, pay the admission fee, and complete enrollment formalities. Welcome to our academic community!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ADMISSION FORM SECTION (Your Original Code - Preserved) -->
+  <section class="c-all h-quote">
+            <div class="container">
+                <div class="row">
+                    <div class="col-sm-6 all-title quote-title qu-new">
+                        <h2>Request an Admission</h2>
+                        <p>
+                            Fusce purus mauris, blandit vitae purus eget, viverra volutpat nibh. Nam in elementum nisi, a placerat nisi. Quisque ullamcorper magna in odio rhoncus semper.Sed nec ultricies velit. Aliquam non massa id enim ultrices aliquet a ac
+                        tortor.
+                        </p>
+                        <p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</p>
+                        <p class="help-line">Help Line
+                            <span>+010 4561 32145</span>
+                        </p>
+                        <span class="help-arrow pulse">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+                    </div>
+                    <div class="col-sm-6">
+                        <div class="n-form-com admiss-form">
+                            <div class="col s12">
+                                <form class="form-horizontal">
+                                    <div class="mt-3">
+                                        <label>Full Name:</label>
+                                        <div>
+                                            <input
+                                                type="text"
+                                                class="form-control"
+                                                placeholder="Enter your name"
+                                                required
+                                            >
+                                        </div>
+                                    </div>
+                                    <div class="mt-3">
+                                        <label>Phone:</label>
+                                        <div>
+                                            <input
+                                                type="number"
+                                                class="form-control"
+                                                placeholder="Enter your phone number"
+                                                required
+                                            >
+                                        </div>
+                                    </div>
+                                    <div class="mt-3">
+                                        <label>Email Id:</label>
+                                        <div>
+                                            <input
+                                                type="email"
+                                                class="form-control"
+                                                placeholder="Enter email"
+                                                required
+                                            >
+                                        </div>
+                                    </div>
+                                    <div class="mt-3">
+                                        <label>Your City:</label>
+                                        <div>
+                                            <input type="text" class="form-control" placeholder="Enter your city">
+                                        </div>
+                                    </div>
+                                    <div class="mt-3">
+                                        <label>Education:</label>
+                                        <div>
+                                            <input type="text" class="form-control" placeholder="Enter your education">
+                                        </div>
+                                    </div>
+                                    <div class="mt-3">
+                                       <label>Course:</label>
+                                            <div>
+                                                <select class="form-select">
+                                                    <option>-- Select Course --</option>
+                                                    <option>B.Tech – Aerospace Engineering</option>
+                                                    <option>B.Sc – Agriculture</option>
+                                                    <option>B.Des – Fashion Technology</option>
+                                                    <option>B.Tech – Marine Engineering</option>
+                                                    <option>B.Tech – Civil Engineering</option>
+                                                    <option>Full Stack Web Development</option>
+                                                    <option>Professional Accounting</option>
+                                                    <option>.NET Full Stack Development</option>
+                                                    <option>Java Full Stack Development</option>
+                                                    <option>B.Tech – Chemical Engineering</option>
+                                                </select>
+                                            </div>
+
+                                    </div>
+                                    <div class=" mt-3 mar-bot-0">
+                                        <input type="submit" value="APPLY NOW" class="light-btn">
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Student <span>Success Stories</span></h2>
+                <p>Hear from our alumni about their transformative experiences</p>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">
+                                The quality of education and support I received was exceptional. The faculty genuinely cares about student success, and the career services helped me land my dream job.
+                            </p>
+                            <div class="testimonial-author">
+                                <img src="https://i.pravatar.cc/150?img=1" alt="Student" class="author-image">
+                                <div class="author-info">
+                                    <h5>Sarah Johnson</h5>
+                                    <p>Computer Science Graduate</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">
+                                The hands-on learning approach and industry connections made all the difference. I gained practical skills that employers value, and I'm now working at a top tech company.
+                            </p>
+                            <div class="testimonial-author">
+                                <img src="https://i.pravatar.cc/150?img=13" alt="Student" class="author-image">
+                                <div class="author-info">
+                                    <h5>Michael Chen</h5>
+                                    <p>Engineering Graduate</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">
+                                Best decision of my life! The curriculum is updated with industry trends, and the campus facilities are world-class. I made lifelong friends and incredible memories here.
+                            </p>
+                            <div class="testimonial-author">
+                                <img src="https://i.pravatar.cc/150?img=5" alt="Student" class="author-image">
+                                <div class="author-info">
+                                    <h5>Priya Sharma</h5>
+                                    <p>Business Administration Graduate</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked <span>Questions</span></h2>
+                <p>Find answers to common questions about our admission process</p>
+            </div>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            What are the admission requirements?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Admission requirements vary by program. Generally, you need a high school diploma or equivalent for undergraduate programs, and a bachelor's degree for graduate programs. Specific GPA requirements, test scores, and prerequisite courses may apply depending on your chosen field of study.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            When is the application deadline?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            We have rolling admissions throughout the year, but priority deadlines are: Fall semester - June 30th, Spring semester - November 30th, and Summer semester - March 31st. Early applications are encouraged as spaces fill quickly.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                            Are scholarships available?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes! We offer merit-based scholarships, need-based financial aid, and program-specific grants. Scholarships range from 25% to 100% tuition coverage. All applicants are automatically considered for merit scholarships, and separate applications are available for need-based aid.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                            Can I apply for multiple programs?
+                        </button>
+                    </h2>
+                    <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Yes, you can apply to up to three programs in a single application. However, you'll need to submit separate statements of purpose for each program explaining your interest and qualifications. Additional application fees may apply for multiple programs.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                            How long does the admission process take?
+                        </button>
+                    </h2>
+                    <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Once your application is complete with all required documents, the review process typically takes 2-4 weeks. You'll receive an email notification regarding your admission decision. In some cases, additional information or interviews may be requested, which can extend the timeline.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER (Using your existing footer code) -->
+  
+     <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <!-- Logo Section -->
+                <div class="footer-logo-section">
+                    <a href="#" class="footer-logo" >
+                        <img  id="logic" src="./images/logic.png" alt="B2B Website Logo" class="site-logo">
+
+                    </a>
+                    <div class="footer-divider"></div>
+                    <p class="footer-description">
+                        PrebuiltUI is a growing collection of beautifully designed, production-ready Tailwind CSS UI components.
+                    </p>
+                </div>
+
+                <!-- Important Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Important Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Home</a>
+                        <a href="#" class="footer-link">About</a>
+                        <a href="#" class="footer-link">Portfolio</a>
+                        <a href="#" class="footer-link">Contact</a>
+                        <a href="#" class="footer-link">FAQ</a>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Social Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Twitter</a>
+                        <a href="#" class="footer-link">Instagram</a>
+                        <a href="#" class="footer-link">Youtube</a>
+                        <a href="#" class="footer-link">Linkedin</a>
+                    </div>
+                </div>
+
+                <!-- Subscribe Section -->
+                <div class="footer-subscribe-section">
+                    <h3 class="footer-section-title">Subscribe for news</h3>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Enter your email.." class="subscribe-input" required />
+                        <button type="submit" class="subscribe-button">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">@copy 2025</p>
+                <div class="footer-legal-links">
+                    <a href="#" class="footer-legal-link">Terms & Conditions</a>
+                    <div class="footer-separator"></div>
+                    <a href="#" class="footer-legal-link">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- SCRIPTS -->
+    <script src="js/main.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/custom.js"></script>
+    
+    <script>
+        // Counter Animation
+        const animateCounter = (element) => {
+            const target = parseInt(element.getAttribute('data-target'));
+            const duration = 2000;
+            const increment = target / (duration / 16);
+            let current = 0;
+
+            const updateCounter = () => {
+                current += increment;
+                if (current < target) {
+                    element.textContent = Math.floor(current);
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            };
+
+            updateCounter();
+        };
+
+        // Intersection Observer for counters
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        if (counter.textContent === '0') {
+                            animateCounter(counter);
+                        }
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const statsSection = document.querySelector('.stats-section');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Timeline animation on scroll
+        const timelineObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, { threshold: 0.2 });
+
+        document.querySelectorAll('.timeline-item').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(20px)';
+            item.style.transition = 'all 0.6s ease';
+            timelineObserver.observe(item);
+        });
+
+        // Form submission handler
+        document.querySelector('.admiss-form form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your application! We will review your submission and contact you soon.');
+            this.reset();
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

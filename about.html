@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>About Us - Education Master</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about Education Master - A leading institution committed to excellence in education">
+    <meta name="keyword" content="about education, university about, college information">
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link href="css/bootstrap.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/style-mob.css" rel="stylesheet" />
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Hero Section with Animation */
+        .about-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+            animation: moveBackground 20s linear infinite;
+        }
+
+        @keyframes moveBackground {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 50px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            animation: fadeInDown 1s ease;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            animation: fadeInUp 1s ease 0.3s backwards;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Stats Counter Section */
+        .stats-section {
+            background: #fff;
+            padding: 80px 0;
+            margin-top: -50px;
+            position: relative;
+            z-index: 3;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .stat-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            border-color: #667eea;
+        }
+
+        .stat-icon {
+            font-size: 50px;
+            color: #667eea;
+            margin-bottom: 15px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .stat-number {
+            font-size: 42px;
+            font-weight: 700;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 16px;
+            color: #666;
+            font-weight: 500;
+        }
+
+        /* Mission & Vision Cards */
+        .mission-vision {
+            padding: 80px 0;
+            background: linear-gradient(to bottom, #f8f9fa, #fff);
+        }
+
+        .mv-card {
+            background: #fff;
+            border-radius: 20px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s;
+        }
+
+        .mv-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(102, 126, 234, 0.1), transparent);
+            transform: rotate(45deg);
+            transition: all 0.6s;
+        }
+
+        .mv-card:hover::before {
+            animation: shine 1.5s;
+        }
+
+        @keyframes shine {
+            0% { transform: translateX(-100%) rotate(45deg); }
+            100% { transform: translateX(100%) rotate(45deg); }
+        }
+
+        .mv-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(102, 126, 234, 0.3);
+        }
+
+        .mv-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+
+        .mv-card h3 {
+            font-size: 28px;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .mv-card p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* Core Values Section */
+        .core-values {
+            padding: 80px 0;
+            background: #fff;
+        }
+
+        .value-item {
+            text-align: center;
+            padding: 30px 20px;
+            margin-bottom: 30px;
+            border-radius: 15px;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .value-item:hover {
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            transform: scale(1.05);
+        }
+
+        .value-item:hover .value-icon,
+        .value-item:hover h4,
+        .value-item:hover p {
+            color: #fff;
+        }
+
+        .value-icon {
+            font-size: 48px;
+            color: #667eea;
+            margin-bottom: 15px;
+            transition: all 0.3s;
+        }
+
+        .value-item h4 {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .value-item p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            transition: all 0.3s;
+        }
+
+        /* Team Section */
+        .team-section {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .team-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            transition: all 0.3s;
+        }
+
+        .team-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .team-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .team-card:hover .team-img {
+            transform: scale(1.1);
+        }
+
+        .team-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .team-name {
+            font-size: 22px;
+            color: #333;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .team-role {
+            color: #667eea;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .team-bio {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Timeline Section */
+        .timeline-section {
+            padding: 80px 0;
+            background: #fff;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 30px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(to bottom, #667eea, #764ba2);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            margin-bottom: 50px;
+            position: relative;
+            width: 50%;
+            padding: 0 40px;
+            animation: slideIn 0.6s ease backwards;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .timeline-item:nth-child(1) { animation-delay: 0.1s; }
+        .timeline-item:nth-child(2) { animation-delay: 0.2s; }
+        .timeline-item:nth-child(3) { animation-delay: 0.3s; }
+        .timeline-item:nth-child(4) { animation-delay: 0.4s; }
+
+        .timeline-dot {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #667eea;
+            border-radius: 50%;
+            top: 0;
+            border: 4px solid #fff;
+            box-shadow: 0 0 0 4px #667eea;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-dot {
+            right: -10px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: -10px;
+        }
+
+        .timeline-content {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+
+        .timeline-content:hover {
+            background: #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            transform: scale(1.05);
+        }
+
+        .timeline-year {
+            font-size: 18px;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .timeline-title {
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .timeline-desc {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Accreditation Section */
+        .accreditation-section {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+        }
+
+        .accreditation-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .accred-logo {
+            width: 150px;
+            height: 100px;
+            background: #fff;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+            filter: grayscale(100%);
+        }
+
+        .accred-logo:hover {
+            filter: grayscale(0%);
+            transform: translateY(-10px) scale(1.1);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        }
+
+        /* Footer Styles */
+       
+
+        .subscribe-form {
+            display: flex;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            gap: 0.5rem;
+            height: 3.25rem;
+            max-width: 20rem;
+            width: 100%;
+            border-radius: 9999px;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        .subscribe-input {
+            width: 100%;
+            height: 100%;
+            padding-left: 1.5rem;
+            outline: none;
+            font-size: 0.875rem;
+            background-color: transparent;
+            color: #ffffff;
+            border: none;
+        }
+
+        .subscribe-input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.75rem;
+        }
+
+        .subscribe-button {
+            background: linear-gradient(to bottom, #5623D8, #7B53E2);
+            width: 14rem;
+            height: 2.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            color: #ffffff;
+            cursor: pointer;
+            margin-right: 0.375rem;
+            border: none;
+            transition: transform 0.2s;
+        }
+
+        .subscribe-button:active {
+            transform: scale(0.95);
+        }
+
+        
+.footer {
+            background-color: #000000;
+            padding: 3rem 1rem 61%;
+        }
+
+        .footer-container {
+            width: 100%;
+            max-width: 80rem;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 3rem 2rem;
+        }
+
+        img#logic {
+    width: 32%;
+    border-radius: 24%;
+}
+        /* Logo Section */
+        .footer-logo-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-logo {
+            display: inline-block;
+        }
+
+        .footer-divider {
+            width: 100%;
+            max-width: 13rem;
+            height: 1px;
+            margin-top: 2rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-description {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 1.5rem;
+            max-width: 32rem;
+            line-height: 1.625;
+        }
+
+        /* Links Sections */
+        .footer-links-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-section-title {
+            font-size: 0.875rem;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .footer-link {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #ffffff;
+        }
+
+        /* Subscribe Section */
+        .footer-subscribe-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+         /* Bottom Section */
+        .footer-bottom-divider {
+            width: 100%;
+            height: 1px;
+            margin-top: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .footer-copyright {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .footer-legal-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .footer-legal-link {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-legal-link:hover {
+            color: #ffffff;
+        }
+
+        .footer-separator {
+            width: 1px;
+            height: 1rem;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Responsive Styles */
+        @media (min-width: 768px) {
+            .footer {
+                padding: 3rem 1.5rem;
+            }
+
+            .footer-logo-section,
+            .footer-links-section,
+            .footer-subscribe-section {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-logo-section {
+                width: 45%;
+            }
+
+            .footer-links-section {
+                width: 45%;
+            }
+
+            .footer-subscribe-section {
+                width: 45%;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer {
+                padding: 3rem 2rem;
+            }
+
+            .footer-logo-section {
+                width: 35%;
+            }
+
+            .footer-links-section {
+                width: 15%;
+            }
+
+            .footer-subscribe-section {
+                width: 25%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-content h1 { font-size: 32px; }
+            .timeline::before { left: 30px; }
+            .timeline-item { width: 100%; left: 0 !important; padding-left: 60px; text-align: left !important; }
+            .timeline-item .timeline-dot { left: 20px !important; right: auto !important; }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- MOBILE MENU -->
+     <section>
+            <div class="ed-mob-menu">
+                <div class="ed-mob-menu-con">
+                    <div class="ed-mm-left">
+                        <div class="wed-logo">
+                            <a href="index.html"><img src="images/12.png" alt="" /></a>
+                        </div>
+                    </div>
+                    <div class="ed-mm-right">
+                        <div class="ed-mm-menu">
+                            <a href="#!" class="ed-micon">
+                                <i class="fab fa-bars"></i>
+                            </a>
+                            <div class="ed-mm-inn">
+                                <a href="#!" class="ed-mi-close">
+                                    <i class="fab fa-times"></i>
+                                </a>
+                                <h4>All Courses</h4>
+                               
+                                <h4>User Account</h4>
+                                <ul>
+                                    <li>
+                                        <a href="Sign.html">Sign In</a>
+                                    </li>
+                                    <li>
+                                        <a href="register.html" >Register</a>
+                                    </li>
+                                </ul>
+                                <h4>All Pages</h4>
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="about.html">About us</a>
+                                    </li>
+                                    <li>
+                                        <a href="admission.html">Admission</a>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="course-details.html">Course details</a>
+                                    </li>
+                                    <li>
+                                        <a href="awards.html">Awards</a>
+                                    </li>
+                                    <li>
+                                        <a href="seminar.html">Seminar</a>
+                                    </li>
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-details.html">Event details</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-register.html">Event register</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                                <h4>User Profile</h4>
+                                <ul>
+                                    <li>
+                                        <a href="dashboard.html">User profile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-courses.html">Courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-exams.html">Exams</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-profile.html">Prfile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-time-line.html">Time line</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!--HEADER SECTION-->
+    <section>
+        <div class="ed-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="ed-com-t1-left">
+                            <ul>
+                                <li><a href="#">📍 Lake Road, Suite 180, Farmington Hills, Michigan, U.S.A.</a></li>
+                                <li><a href="#">Phone: +101-1231-1231</a></li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-right">
+                            <ul>
+                                <li><a href="Sign.html">Sign In</a></li>
+                                <li><a href="register.html">Sign Up</a></li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-social">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a></li>
+                                <li><a href="#"><i class="fab fa-x-twitter"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="top-logo" data-spy="affix" data-offset-top="250">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="wed-logo">
+                                <a href="index.html"><img src="images/12.png" alt="" ></a>
+                            </div>
+                            <div class="main-menu">
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li class="about-menu">
+                                        <a href="about.html" class="mm-arr">About us</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="about-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay menu-about" href="admission.html">
+                                                                <img src="images/h-about.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s2">
+                                                        <p>Want to change the world? At Berkeley we’re doing just that. When you join the Golden Bear community, you’re part of an institution that shifts the global conversation every single day.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s3">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="all-courses.html">All Courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="course-details.html">Course details</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="about.html">About</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="admission.html">Admission</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="awards.html">Awards</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s4">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="dashboard.html">Student profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-courses.html">Dashboard courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-exams.html">Dashboard exams</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-profile.html">Dashboard profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-time-line.html">Dashboard timeline</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="admi-menu">
+                                        <a href="#" class="mm-arr">Admission</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="admi-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="about.html">
+                                                                <img src="images/h-about1.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="admission.html">
+                                                                <img src="images/h-adm1.jpg" alt="">
+                                                                <span>Admission</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="admission.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="awards.html">
+                                                                <img src="images/h-cam1.jpg" alt="">
+                                                                <span>History & awards</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="awards.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s4">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="seminar.html">
+                                                                <img src="images/h-res1.jpg" alt="">
+                                                                <span>Seminar 2025</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="seminar.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All Courses</a>
+                                    </li>
+                                    <!--<li><a class='dropdown-button ed-sub-menu' href='#' data-activates='dropdown1'>Courses</a></li>-->
+                                   
+                                    
+
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="dashboard.html">Student</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="all-drop-down-menu"></div>
+                    </div>
+                </div>
+            </div>
+
+    </section>
+
+    <!-- HERO SECTION -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>About Education Master</h1>
+                <p>Empowering minds, shaping futures through excellence in education</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa fa-graduation-cap"></i></div>
+                        <div class="stat-number" data-count="50000">0</div>
+                        <div class="stat-label">Graduates</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa fa-book"></i></div>
+                        <div class="stat-number" data-count="200">0</div>
+                        <div class="stat-label">Courses Offered</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa fa-users"></i></div>
+                        <div class="stat-number" data-count="500">0</div>
+                        <div class="stat-label">Expert Faculty</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-box">
+                        <div class="stat-icon"><i class="fa fa-trophy"></i></div>
+                        <div class="stat-number" data-count="150">0</div>
+                        <div class="stat-label">Awards Won</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center" style="margin-bottom: 50px;">
+                    <div class="con-title">
+                        <h2>Our <span>Mission & Vision</span></h2>
+                        <p>Committed to transforming lives through quality education</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="mv-card">
+                        <div class="mv-icon"><i class="fa fa-bullseye"></i></div>
+                        <h3>Our Mission</h3>
+                        <p>To provide world-class education that empowers students with knowledge, skills, and values necessary to excel in their chosen fields and contribute positively to society. We strive to create an inclusive learning environment that fosters critical thinking, innovation, and lifelong learning.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="mv-card">
+                        <div class="mv-icon"><i class="fa fa-eye"></i></div>
+                        <h3>Our Vision</h3>
+                        <p>To be a globally recognized institution of excellence, known for transformative education, cutting-edge research, and producing leaders who make meaningful contributions to their communities and the world. We envision a future where education knows no boundaries.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE VALUES -->
+    <section class="core-values">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center" style="margin-bottom: 50px;">
+                    <div class="con-title">
+                        <h2>Our <span>Core Values</span></h2>
+                        <p>The principles that guide everything we do</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fa fa-lightbulb"></i></div>
+                        <h4>Innovation</h4>
+                        <p>Embracing creativity and new ideas to enhance learning experiences</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fa fa-star"></i></div>
+                        <h4>Excellence</h4>
+                        <p>Pursuing the highest standards in education and research</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fa fa-heart"></i></div>
+                        <h4>Integrity</h4>
+                        <p>Upholding honesty, transparency, and ethical practices</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fa fa-handshake"></i></div>
+                        <h4>Collaboration</h4>
+                        <p>Working together to achieve common goals and success</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fa fa-globe"></i></div>
+                        <h4>Diversity</h4>
+                        <p>Celebrating and respecting diverse perspectives and cultures</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-item">
+                        <div class="value-icon"><i class="fa fa-rocket"></i></div>
+                        <h4>Growth</h4>
+                        <p>Fostering continuous learning and personal development</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE SECTION -->
+    <section class="timeline-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center" style="margin-bottom: 50px;">
+                    <div class="con-title">
+                        <h2>Our <span>Journey</span></h2>
+                        <p>Milestones that shaped our institution</p>
+                    </div>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1985</div>
+                        <h4 class="timeline-title">Foundation</h4>
+                        <p class="timeline-desc">Education Master was founded with a vision to provide quality education to all students regardless of their background.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">1995</div>
+                        <h4 class="timeline-title">First Accreditation</h4>
+                        <p class="timeline-desc">Received our first NAAC accreditation with an A grade, marking a decade of academic excellence and student success.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2005</div>
+                        <h4 class="timeline-title">Campus Expansion</h4>
+                        <p class="timeline-desc">Opened new state-of-the-art facilities including modern labs, library, and sports complex to enhance student experience.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2015</div>
+                        <h4 class="timeline-title">International Recognition</h4>
+                        <p class="timeline-desc">Established partnerships with leading global universities and achieved international accreditation standards.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-year">2024</div>
+                        <h4 class="timeline-title">Digital Transformation</h4>
+                        <p class="timeline-desc">Launched comprehensive online learning platform and became a leader in blended education delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION -->
+    <section class="team-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center" style="margin-bottom: 50px;">
+                    <div class="con-title">
+                        <h2>Meet Our <span>Leadership Team</span></h2>
+                        <p>Dedicated professionals committed to educational excellence</p>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="https://i.pinimg.com/736x/e4/19/fd/e419fd221bc20357bf3247d17f0ae123.jpg" alt="Team Member" class="team-img">
+                        <div class="team-info">
+                            <h4 class="team-name">Dr. Robert Anderson</h4>
+                            <p class="team-role">President & Chancellor</p>
+                            <p class="team-bio">Leading our institution with 25+ years of experience in educational administration and strategic development.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="https://i.pinimg.com/1200x/1c/85/2e/1c852ea928150dfcf54c5457dbca0a35.jpg" alt="Team Member" class="team-img">
+                        <div class="team-info">
+                            <h4 class="team-name">Prof. Sarah Mitchell</h4>
+                            <p class="team-role">Dean of Academic Affairs</p>
+                            <p class="team-bio">Overseeing academic programs and curriculum development to ensure world-class education standards.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="https://i.pinimg.com/1200x/12/1c/b4/121cb48ddc0dde82e1e3581770d1c18b.jpg" alt="Team Member" class="team-img">
+                        <div class="team-info">
+                            <h4 class="team-name">Dr. James Rodriguez</h4>
+                            <p class="team-role">Director of Research</p>
+                            <p class="team-bio">Pioneering innovative research initiatives and fostering a culture of academic inquiry and discovery.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCREDITATION SECTION -->
+    <section class="accreditation-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <div class="con-title">
+                        <h2>Accredited & <span>Recognized By</span></h2>
+                        <p>Affiliated with prestigious educational bodies and organizations</p>
+                    </div>
+                    <div class="accreditation-logos">
+                        <div class="accred-logo">
+                            <img src="https://i.pinimg.com/1200x/95/bf/a0/95bfa05ebb7ebcf657ce49d893015faf.jpg" alt="NAAC" style="width: 100%;">
+                        </div>
+                        <div class="accred-logo">
+                            <img src="https://i.pinimg.com/1200x/7f/a7/a2/7fa7a27936dc145943bffb68048c968c.jpg" alt="UGC" style="width: 100%;">
+                        </div>
+                        <div class="accred-logo">
+                            <img src="https://i.pinimg.com/736x/43/5e/42/435e42d13fe7f1f6c5125ecc1cd3d6a9.jpg" alt="NBA" style="width: 100%;">
+                        </div>
+                        <div class="accred-logo">
+                            <img src="https://i.pinimg.com/736x/3e/55/5d/3e555d13595e2ae7037be6a8473953b7.jpg" alt="ISO" style="width: 100%;">
+                        </div>
+                        <div class="accred-logo">
+                            <img src="https://i.pinimg.com/736x/4f/ad/29/4fad29271e4ae9837f21d4d329cc3876.jpg" alt="AICTE" style="width: 100%;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <!-- Logo Section -->
+                <div class="footer-logo-section">
+                    <a href="#" class="footer-logo" >
+                        <img  id="logic" src="./images/logic.png" alt="B2B Website Logo" class="site-logo">
+
+                    </a>
+                    <div class="footer-divider"></div>
+                    <p class="footer-description">
+                        PrebuiltUI is a growing collection of beautifully designed, production-ready Tailwind CSS UI components.
+                    </p>
+                </div>
+
+                <!-- Important Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Important Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Home</a>
+                        <a href="#" class="footer-link">About</a>
+                        <a href="#" class="footer-link">Portfolio</a>
+                        <a href="#" class="footer-link">Contact</a>
+                        <a href="#" class="footer-link">FAQ</a>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Social Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Twitter</a>
+                        <a href="#" class="footer-link">Instagram</a>
+                        <a href="#" class="footer-link">Youtube</a>
+                        <a href="#" class="footer-link">Linkedin</a>
+                    </div>
+                </div>
+
+                <!-- Subscribe Section -->
+                <div class="footer-subscribe-section">
+                    <h3 class="footer-section-title">Subscribe for news</h3>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Enter your email.." class="subscribe-input" required />
+                        <button type="submit" class="subscribe-button">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">@copy 2025</p>
+                <div class="footer-legal-links">
+                    <a href="#" class="footer-legal-link">Terms & Conditions</a>
+                    <div class="footer-separator"></div>
+                    <a href="#" class="footer-legal-link">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/custom.js"></script>
+
+    <script>
+        // Counter Animation for Stats
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-count'));
+                const duration = 2000;
+                const increment = target / (duration / 16);
+                let current = 0;
+                
+                const updateCounter = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current).toLocaleString();
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target.toLocaleString();
+                    }
+                };
+                
+                updateCounter();
+            });
+        }
+
+        // Trigger animation when stats section is in view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsSection = document.querySelector('.stats-section');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile Menu Toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuIcon = document.querySelector('.ed-micon');
+            const closeIcon = document.querySelector('.ed-mi-close');
+            const mobileMenu = document.querySelector('.ed-mm-inn');
+
+            if (menuIcon) {
+                menuIcon.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    if (mobileMenu) mobileMenu.style.left = '0';
+                });
+            }
+
+            if (closeIcon) {
+                closeIcon.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    if (mobileMenu) mobileMenu.style.left = '-100%';
+                });
+            }
+        });
+    </script>
+
+</body>
+</html>

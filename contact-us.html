@@ -1,0 +1,1752 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<!-- Mirrored from rn53themes.net/themes/demo/education-master/contact-us.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 12 Jan 2026 09:34:10 GMT -->
+<head>
+    <title>Education</title>
+    <!-- META TAGS -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Education master is one of the best educational html template, it's suitable for all education websites like university,college,school,online education,tution center,distance education,computer education">
+    <meta name="keyword" content="education html template, university template, college template, school template, online education template, tution center template">
+    <!-- FAV ICON(BROWSER TAB ICON) -->
+   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+    <!-- FONTAWESOME ICONS -->
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <!-- ALL CSS FILES -->
+    <link href="css/bootstrap.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <!-- RESPONSIVE.CSS ONLY FOR MOBILE AND TABLET VIEWS -->
+    <link href="css/style-mob.css" rel="stylesheet" />
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+	<script src="js/html5shiv.js"></script>
+	<script src="js/respond.min.js"></script>
+	<![endif]-->
+</head>
+
+<style>
+     .particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(99, 102, 241, 0.5);
+            border-radius: 50%;
+            animation: particleFloat 15s infinite;
+        }
+
+        @keyframes particleFloat {
+            0%, 100% {
+                transform: translateY(0) translateX(0);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100vh) translateX(100px);
+                opacity: 0;
+            }
+        }
+
+        /* Hero Contact Section */
+        .contact-hero {
+            position: relative;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            padding: 100px 0 80px;
+            overflow: hidden;
+        }
+
+        .contact-hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle at 20% 50%, rgba(99, 102, 241, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(236, 72, 153, 0.1) 0%, transparent 50%);
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Glowing Title */
+        .hero-title {
+            text-align: center;
+            margin-bottom: 80px;
+        }
+
+        .hero-title h1 {
+            font-size: 40px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #6366f1, #ec4899, #8b5cf6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 20px;
+            animation: titleGlow 3s ease-in-out infinite;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        @keyframes titleGlow {
+            0%, 100% {
+                filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.5));
+            }
+            50% {
+                filter: drop-shadow(0 0 40px rgba(236, 72, 153, 0.8));
+            }
+        }
+
+        .hero-title p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 20px;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        /* 3D Contact Cards */
+        .contact-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            perspective: 1000px;
+        }
+
+        .contact-card {
+            position: relative;
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+            backdrop-filter: blur(10px);
+            border-radius: 30px;
+            padding: 50px 35px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transform-style: preserve-3d;
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+            cursor: pointer;
+            overflow: hidden;
+        }
+
+        .contact-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(99, 102, 241, 0.3), transparent);
+            transform: rotate(45deg);
+            transition: all 0.6s;
+        }
+
+        .contact-card:hover::before {
+            left: 100%;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-20px) rotateX(5deg) rotateY(5deg);
+            box-shadow: 0 40px 80px rgba(99, 102, 241, 0.4),
+                        0 0 50px rgba(236, 72, 153, 0.3);
+            border-color: rgba(99, 102, 241, 0.5);
+        }
+
+        .card-glow {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.4) 0%, transparent 70%);
+            opacity: 0;
+            transition: opacity 0.6s;
+        }
+
+        .contact-card:hover .card-glow {
+            opacity: 1;
+        }
+
+        .card-icon-wrapper {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .card-icon {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            border-radius: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 45px;
+            color: #fff;
+            transition: all 0.6s;
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+            animation: iconBounce 2s ease-in-out infinite;
+        }
+
+        @keyframes iconBounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        .contact-card:hover .card-icon {
+            transform: scale(1.15) rotate(360deg);
+            background: linear-gradient(135deg, #ec4899, #8b5cf6);
+            box-shadow: 0 15px 40px rgba(236, 72, 153, 0.6);
+            animation: none;
+        }
+
+        .card-content h3 {
+            font-size: 26px;
+            color: #fff;
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .card-content p {
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.8;
+            font-size: 15px;
+            text-align: center;
+        }
+
+        .card-content a {
+            color: #6366f1;
+            text-decoration: none;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .card-content a:hover {
+            color: #ec4899;
+            transform: translateX(5px);
+        }
+
+        /* Interactive Map Section */
+        .map-wrapper {
+            margin: 100px 0;
+            position: relative;
+        }
+
+        .map-container {
+            position: relative;
+            border-radius: 40px;
+            overflow: hidden;
+            box-shadow: 0 30px 90px rgba(0, 0, 0, 0.5);
+            height: 700px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            filter: invert(90%) hue-rotate(180deg);
+            transition: filter 0.5s;
+        }
+
+        .map-container:hover iframe {
+            filter: invert(0%) hue-rotate(0deg);
+        }
+
+        /* Futuristic Form */
+        .contact-form-wrapper {
+            position: absolute;
+            top: 50%;
+            right: 5%;
+            transform: translateY(-50%);
+            width: 480px;
+            background: linear-gradient(135deg, rgba(26, 26, 46, 0.95), rgba(22, 33, 62, 0.95));
+            backdrop-filter: blur(20px);
+            border-radius: 35px;
+            padding: 50px 40px;
+            border: 2px solid rgba(99, 102, 241, 0.3);
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6),
+                        inset 0 0 50px rgba(99, 102, 241, 0.1);
+            animation: formSlideIn 1s ease;
+        }
+
+        @keyframes formSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50%) translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(-50%) translateX(0);
+            }
+        }
+
+        .form-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .form-title .subtitle {
+            color: #6366f1;
+            font-size: 14px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-bottom: 10px;
+        }
+
+        .form-title h2 {
+            font-size: 38px;
+            color: #fff;
+            font-weight: 800;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, #fff, #6366f1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .form-title .description {
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 13px;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            position: relative;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 18px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            color: #fff;
+            font-size: 15px;
+            transition: all 0.4s;
+            outline: none;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            background: rgba(99, 102, 241, 0.1);
+            border-color: #6366f1;
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.3),
+                        inset 0 0 20px rgba(99, 102, 241, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .form-group textarea {
+            resize: none;
+            min-height: 130px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: #fff;
+            border: none;
+            padding: 18px 50px;
+            border-radius: 15px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s;
+            box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+        }
+
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: rgba(255, 255, 255, 0.3);
+            border-radius: 50%;
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .submit-btn:hover::before {
+            width: 400px;
+            height: 400px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(99, 102, 241, 0.6);
+        }
+
+        .submit-btn span {
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Line Decoration */
+        .line-decoration {
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, #6366f1, #ec4899);
+            margin: 15px auto;
+            border-radius: 2px;
+            animation: lineExpand 2s ease-in-out infinite;
+        }
+
+        @keyframes lineExpand {
+            0%, 100% {
+                width: 80px;
+            }
+            50% {
+                width: 120px;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 1200px) {
+            .contact-form-wrapper {
+                position: relative;
+                right: auto;
+                top: auto;
+                transform: none;
+                width: 100%;
+                max-width: 550px;
+                margin: 50px auto 0;
+            }
+
+            .map-container {
+                height: 500px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-title h1 {
+                font-size: 40px;
+            }
+
+            .contact-cards {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form-wrapper {
+                padding: 40px 25px;
+            }
+
+            .map-container {
+                height: 400px;
+                border-radius: 25px;
+            }
+        }
+
+        /* Generate particles dynamically with CSS */
+        .particle:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .particle:nth-child(2) { left: 20%; animation-delay: 2s; }
+        .particle:nth-child(3) { left: 30%; animation-delay: 4s; }
+        .particle:nth-child(4) { left: 40%; animation-delay: 1s; }
+        .particle:nth-child(5) { left: 50%; animation-delay: 3s; }
+        .particle:nth-child(6) { left: 60%; animation-delay: 5s; }
+        .particle:nth-child(7) { left: 70%; animation-delay: 2.5s; }
+        .particle:nth-child(8) { left: 80%; animation-delay: 4.5s; }
+        .particle:nth-child(9) { left: 90%; animation-delay: 1.5s; }
+        .particle:nth-child(10) { left: 15%; animation-delay: 3.5s; }
+    
+.footer {
+            background-color: #000000;
+            padding: 3rem 1rem 61%;
+        }
+
+        .footer-container {
+            width: 100%;
+            max-width: 80rem;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 3rem 2rem;
+        }
+
+        img#logic {
+    width: 32%;
+    border-radius: 24%;
+}
+        /* Logo Section */
+        .footer-logo-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-logo {
+            display: inline-block;
+        }
+
+        .footer-divider {
+            width: 100%;
+            max-width: 13rem;
+            height: 1px;
+            margin-top: 2rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-description {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 1.5rem;
+            max-width: 32rem;
+            line-height: 1.625;
+        }
+
+        /* Links Sections */
+        .footer-links-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-section-title {
+            font-size: 0.875rem;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .footer-link {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #ffffff;
+        }
+
+        /* Subscribe Section */
+        .footer-subscribe-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .subscribe-form {
+            display: flex;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            gap: 0.5rem;
+            height: 3.25rem;
+            max-width: 20rem;
+            width: 100%;
+            border-radius: 9999px;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        .subscribe-input {
+            width: 100%;
+            height: 100%;
+            padding-left: 1.5rem;
+            outline: none;
+            font-size: 0.875rem;
+            background-color: transparent;
+            color: #ffffff;
+            border: none;
+        }
+
+        .subscribe-input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.75rem;
+        }
+
+        .subscribe-button {
+            background: linear-gradient(to bottom, #5623D8, #7B53E2);
+            width: 14rem;
+            height: 2.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            color: #ffffff;
+            cursor: pointer;
+            margin-right: 0.375rem;
+            border: none;
+            transition: transform 0.2s;
+        }
+
+        .subscribe-button:active {
+            transform: scale(0.95);
+        }
+
+        /* Bottom Section */
+        .footer-bottom-divider {
+            width: 100%;
+            height: 1px;
+            margin-top: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .footer-copyright {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .footer-legal-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .footer-legal-link {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-legal-link:hover {
+            color: #ffffff;
+        }
+
+        .footer-separator {
+            width: 1px;
+            height: 1rem;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        /* Responsive Styles */
+        @media (min-width: 768px) {
+            .footer {
+                padding: 3rem 1.5rem;
+            }
+
+            .footer-logo-section,
+            .footer-links-section,
+            .footer-subscribe-section {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-logo-section {
+                width: 45%;
+            }
+
+            .footer-links-section {
+                width: 45%;
+            }
+
+            .footer-subscribe-section {
+                width: 45%;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer {
+                padding: 3rem 2rem;
+            }
+
+            .footer-logo-section {
+                width: 35%;
+            }
+
+            .footer-links-section {
+                width: 15%;
+            }
+
+            .footer-subscribe-section {
+                width: 25%;
+            }
+
+
+             .contact-wrapper {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 80px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-wrapper::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="2" fill="rgba(255,255,255,0.1)"/></svg>');
+            animation: drift 20s linear infinite;
+        }
+
+        @keyframes drift {
+            from { transform: translate(0, 0); }
+            to { transform: translate(100px, 100px); }
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+            animation: fadeInDown 0.8s ease;
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .section-header h2 {
+            font-size: 42px;
+            color: #fff;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .section-header h2 span {
+            color: #ffd700;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-header h2 span::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: #ffd700;
+            animation: expandWidth 1s ease forwards;
+        }
+
+        @keyframes expandWidth {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        .section-header p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* Contact Cards Grid */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .contact-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+            animation: fadeInUp 0.8s ease backwards;
+        }
+
+        .contact-card:nth-child(1) { animation-delay: 0.1s; }
+        .contact-card:nth-child(2) { animation-delay: 0.2s; }
+        .contact-card:nth-child(3) { animation-delay: 0.3s; }
+        .contact-card:nth-child(4) { animation-delay: 0.4s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .contact-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.1), transparent);
+            transition: left 0.5s;
+        }
+
+        .contact-card:hover::before {
+            left: 100%;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .card-icon {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 25px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+            color: #fff;
+            transition: all 0.4s;
+            animation: pulse 2s ease infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+
+        .contact-card:hover .card-icon {
+            transform: rotateY(360deg);
+            animation: none;
+        }
+
+        .contact-card h3 {
+            font-size: 22px;
+            color: #333;
+            margin-bottom: 15px;
+            font-weight: 600;
+        }
+
+        .contact-card p {
+            color: #666;
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        .contact-card a {
+            color: #667eea;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .contact-card a:hover {
+            color: #764ba2;
+        }
+
+        /* Map Section Enhancement */
+        .map-section {
+            position: relative;
+            margin: 60px 0;
+        }
+
+        .map-container {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 1s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+            filter: grayscale(20%);
+            transition: filter 0.3s;
+        }
+
+        .map-container:hover iframe {
+            filter: grayscale(0%);
+        }
+
+        /* Contact Form Overlay */
+        .form-overlay {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 20px;
+            padding: 40px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            backdrop-filter: blur(10px);
+            animation: slideInRight 0.8s ease;
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translate(-50%, -50%) translateX(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translate(-50%, -50%) translateX(0);
+            }
+        }
+
+        .form-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .form-header p {
+            color: #667eea;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        .form-header h2 {
+            font-size: 32px;
+            color: #333;
+            margin: 10px 0;
+            font-weight: 700;
+        }
+
+        .form-header span {
+            color: #999;
+            font-size: 14px;
+        }
+
+        .contact-form {
+            display: grid;
+            gap: 20px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .form-group {
+            position: relative;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 15px;
+            transition: all 0.3s;
+            background: #fff;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+            transform: translateY(-2px);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .submit-btn {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #fff;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .submit-btn::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.3);
+            transform: translate(-50%, -50%);
+            transition: width 0.6s, height 0.6s;
+        }
+
+        .submit-btn:hover::before {
+            width: 300px;
+            height: 300px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        /* Floating Shapes Animation */
+        .floating-shape {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .shape1 {
+            width: 100px;
+            height: 100px;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .shape2 {
+            width: 150px;
+            height: 150px;
+            top: 60%;
+            right: 10%;
+            animation-delay: 2s;
+        }
+
+        .shape3 {
+            width: 80px;
+            height: 80px;
+            bottom: 10%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-30px) rotate(180deg); }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .form-overlay {
+                width: 95%;
+                padding: 25px;
+                position: relative;
+                transform: none;
+                top: auto;
+                left: auto;
+                margin-top: 30px;
+            }
+
+            .map-container iframe {
+                height: 300px;
+            }
+
+            .section-header h2 {
+                font-size: 32px;
+            }
+        }
+
+        }
+</style>
+
+<body>
+
+    <!-- MOBILE MENU -->
+   <section>
+            <div class="ed-mob-menu">
+                <div class="ed-mob-menu-con">
+                    <div class="ed-mm-left">
+                        <div class="wed-logo">
+                            <a href="index.html"><img src="images/12.png" alt="" /></a>
+                        </div>
+                    </div>
+                    <div class="ed-mm-right">
+                        <div class="ed-mm-menu">
+                            <a href="#!" class="ed-micon">
+                                <i class="fab fa-bars"></i>
+                            </a>
+                            <div class="ed-mm-inn">
+                                <a href="#!" class="ed-mi-close">
+                                    <i class="fab fa-times"></i>
+                                </a>
+                                <h4>All Courses</h4>
+                               
+                                <h4>User Account</h4>
+                                <ul>
+                                    <li>
+                                        <a href="Sign.html"  >Sign In</a>
+                                    </li>
+                                    <li>
+                                        <a href="register.html" >Register</a>
+                                    </li>
+                                </ul>
+                                <h4>All Pages</h4>
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="about.html">About us</a>
+                                    </li>
+                                    <li>
+                                        <a href="admission.html">Admission</a>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="course-details.html">Course details</a>
+                                    </li>
+                                    <li>
+                                        <a href="awards.html">Awards</a>
+                                    </li>
+                                    <li>
+                                        <a href="seminar.html">Seminar</a>
+                                    </li>
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-details.html">Event details</a>
+                                    </li>
+                                    <li>
+                                        <a href="event-register.html">Event register</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                                <h4>User Profile</h4>
+                                <ul>
+                                    <li>
+                                        <a href="dashboard.html">User profile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-courses.html">Courses</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-exams.html">Exams</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-profile.html">Prfile</a>
+                                    </li>
+                                    <li>
+                                        <a href="db-time-line.html">Time line</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    <!--HEADER SECTION-->
+    <section>
+        <!-- TOP BAR -->
+        <div class="ed-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="ed-com-t1-left">
+                            <ul>
+                                <li><a href="#">📍 Address
+Lake Road, Suite 180
+Farmington Hills, Michigan, U.S.A.</a>
+                                </li>
+                                <li><a href="#">Phone: +101-1231-1231</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-right">
+                            <ul>
+                                <li><a href="Sign.html" >Sign In</a>
+                                </li>
+                                <li><a href="register.html" >Sign Up</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-social">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook" ></i></a>
+                                </li>
+                                <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                                </li>
+                                <li><a href="#"><i class="fab fa-x-twitter" ></i></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- LOGO AND MENU SECTION -->
+
+       <div class="top-logo" data-spy="affix" data-offset-top="250">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12">
+                            <div class="wed-logo">
+                                <a href="index.html"><img src="images/12.png" alt="" ></a>
+                            </div>
+                            <div class="main-menu">
+                                <ul>
+                                    <li>
+                                        <a href="index.html">Home</a>
+                                    </li>
+                                    <li class="about-menu">
+                                        <a href="about.html" class="mm-arr">About us</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="about-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay menu-about" href="admission.html">
+                                                                <img src="images/h-about.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s2">
+                                                        <p>Want to change the world? At Berkeley we’re doing just that. When you join the Golden Bear community, you’re part of an institution that shifts the global conversation every single day.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s3">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="all-courses.html">All Courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="course-details.html">Course details</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="about.html">About</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="admission.html">Admission</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="awards.html">Awards</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                    <div class="mm1-com mm1-s4">
+                                                        <ul>
+                                                            <li>
+                                                                <a href="dashboard.html">Student profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-courses.html">Dashboard courses</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-exams.html">Dashboard exams</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-profile.html">Dashboard profile</a>
+                                                            </li>
+                                                            <li>
+                                                                <a href="db-time-line.html">Dashboard timeline</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="admi-menu">
+                                        <a href="#" class="mm-arr">Admission</a>
+                                        <!-- MEGA MENU 1 -->
+                                        <div class="mm-pos">
+                                            <div class="admi-mm m-menu">
+                                                <div class="m-menu-inn">
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="about.html">
+                                                                <img src="images/h-about1.jpg" alt="">
+                                                                <span>Academics</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="admission.html">
+                                                                <img src="images/h-adm1.jpg" alt="">
+                                                                <span>Admission</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="admission.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s1">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="awards.html">
+                                                                <img src="images/h-cam1.jpg" alt="">
+                                                                <span>History & awards</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="awards.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                    <div class="mm2-com mm1-com mm1-s4">
+                                                        <div class="ed-course-in">
+                                                            <a class="course-overlay" href="seminar.html">
+                                                                <img src="images/h-res1.jpg" alt="">
+                                                                <span>Seminar 2025</span>
+                                                            </a>
+                                                        </div>
+                                                        <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia. Mauris non tincidunt lectus. Nulla mollis, orci vitae accumsan rhoncus.</p>
+                                                        <a href="seminar.html" class="mm-r-m-btn">Read more</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="all-courses.html">All Courses</a>
+                                    </li>
+                                    <!--<li><a class='dropdown-button ed-sub-menu' href='#' data-activates='dropdown1'>Courses</a></li>-->
+                                   
+                                    
+
+                                    <li>
+                                        <a href="events.html">Events</a>
+                                    </li>
+                                    <li>
+                                        <a href="dashboard.html">Student</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact-us.html">Contact us</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="all-drop-down-menu"></div>
+                    </div>
+                </div>
+            </div>
+
+        <div class="search-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="search-form">
+                            <form>
+                                <div class="sf-type">
+                                    <div class="sf-input">
+                                        <input type="text" id="sf-box" placeholder="Search course and discount courses">
+                                    </div>
+                                    <div class="sf-list">
+                                        <ul>
+                                            <li><a href="online-course-details.html">Accounting/Finance</a></li>
+                                            <li><a href="online-course-details.html">civil engineering</a></li>
+                                            <li><a href="online-course-details.html">Art/Design</a></li>
+                                            <li><a href="online-course-details.html">Marine Engineering</a></li>
+                                            <li><a href="online-course-details.html">Business Management</a></li>
+                                            <li><a href="online-course-details.html">Journalism/Writing</a></li>
+                                            <li><a href="online-course-details.html">Physical Education</a></li>
+                                            <li><a href="online-course-details.html">Political Science</a></li>
+                                            <li><a href="online-course-details.html">Sciences</a></li>
+                                            <li><a href="online-course-details.html">Statistics</a></li>
+                                            <li><a href="online-course-details.html">Web Design/Development</a></li>
+                                            <li><a href="online-course-details.html">SEO</a></li>
+                                            <li><a href="online-course-details.html">Google Business</a></li>
+                                            <li><a href="online-course-details.html">Graphics Design</a></li>
+                                            <li><a href="online-course-details.html">Networking Courses</a></li>
+                                            <li><a href="online-course-details.html">Information technology</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="sf-submit">
+                                    <input type="submit" value="Search Course">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--END HEADER SECTION-->
+
+    <!--SECTION START-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+     <section class="contact-hero">
+        <!-- Animated Background Particles -->
+        <div class="particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-title">
+                <h1>Contact Us</h1>
+                <div class="line-decoration"></div>
+                <p>Connect with us and let's create something amazing together. We're here to answer your questions and bring your ideas to life.</p>
+            </div>
+
+            <div class="contact-cards">
+                <div class="contact-card">
+                    <div class="card-glow"></div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Educate Master</h3>
+                        <p>We Provide Outsourced Software Development Services To Over 50 Clients From 21 Countries.</p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="card-glow"></div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Our Address</h3>
+                        <p>28800 Orchard Lake Road<br>Suite 180, Farmington Hills<br>U.S.A.<br><em style="color: #6366f1;">Next To Airport</em></p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="card-glow"></div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Contact Info</h3>
+                        <p>
+                            <a href="tel:01234874965478"><i class="fas fa-phone"></i> 01 234874 965478</a><br>
+                            <a href="tel:01654874965478"><i class="fas fa-mobile-alt"></i> 01 654874 965478</a><br>
+                            <a href="mailto:info@company.com"><i class="fas fa-envelope"></i> info@company.com</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="card-glow"></div>
+                    <div class="card-icon-wrapper">
+                        <div class="card-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Online Presence</h3>
+                        <p>
+                            <a href="#"><i class="fas fa-link"></i> www.mycompany.com</a><br>
+                            <a href="#"><i class="fab fa-facebook"></i> facebook.com/mycompany</a><br>
+                            <a href="#"><i class="fas fa-blog"></i> blog.mycompany.com</a>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+    <div class="card-glow"></div>
+    <div class="card-icon-wrapper">
+        <div class="card-icon">
+            <i class="fas fa-phone-alt"></i>
+        </div>
+    </div>
+    <div class="card-content">
+        <h3>Call & WhatsApp</h3>
+        <p>
+            <a href="tel:+911234567890"><i class="fas fa-phone"></i> +91 12345 67890</a><br>
+            <a href="https://wa.me/911234567890"><i class="fab fa-whatsapp"></i> WhatsApp Chat</a><br>
+            <a href="#"><i class="fas fa-headset"></i> 24/7 Support</a>
+        </p>
+    </div>
+</div>
+
+
+<div class="contact-card">
+    <div class="card-glow"></div>
+    <div class="card-icon-wrapper">
+        <div class="card-icon">
+            <i class="fas fa-map-marker-alt"></i>
+        </div>
+    </div>
+    <div class="card-content">
+        <h3>Office Location</h3>
+        <p>
+            <a href="#"><i class="fas fa-building"></i> New Delhi, India</a><br>
+            <a href="#"><i class="fas fa-route"></i> Get Directions</a><br>
+            <a href="#"><i class="fas fa-clock"></i> Mon–Fri: 9AM–6PM</a>
+        </p>
+    </div>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map & Form Section -->
+    <section class="map-wrapper">
+        <div class="container">
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6290413.804893654!2d-93.99620524741552!3d39.66116578737809!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880b2d386f6e2619%3A0x7f15825064115956!2sIllinois%2C+USA!5e0!3m2!1sen!2sin!4v1469954001005" allowfullscreen=""></iframe>
+                
+                <div class="contact-form-wrapper">
+                    <div class="form-title">
+                        <div class="subtitle">Send Message</div>
+                        <h2>Get In Touch</h2>
+                        <div class="description">Service Request Form</div>
+                    </div>
+                    
+                    <form class="contact-form" onsubmit="return false;">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="text" placeholder="City" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" placeholder="Country" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea placeholder="Tell us about your project..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    
+    
+    <!--SECTION START-->
+    <section>
+        <div class="full-bot-book">
+            <div class="container">
+                <div class="row">
+                                     <div class="col-md-2 bb-img">
+                            <img src="images/3.png" alt="">
+                        </div>
+                        <div class="col-md-7 bb-text">
+                            <h4>therefore always free from repetition</h4>
+                            <p>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour</p>
+                        </div>
+                        <div class="col-md-3 bb-link">
+                            <a href="course-details.html">Book This Course</a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-grid">
+
+                <!-- Logo Section -->
+                <div class="footer-logo-section">
+                    <a href="#" class="footer-logo" >
+                        <img  id="logic" src="./images/logic.png" alt="B2B Website Logo" class="site-logo">
+
+                    </a>
+                    <div class="footer-divider"></div>
+                    <p class="footer-description">
+                        PrebuiltUI is a growing collection of beautifully designed, production-ready Tailwind CSS UI components.
+                    </p>
+                </div>
+
+                <!-- Important Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Important Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Home</a>
+                        <a href="#" class="footer-link">About</a>
+                        <a href="#" class="footer-link">Portfolio</a>
+                        <a href="#" class="footer-link">Contact</a>
+                        <a href="#" class="footer-link">FAQ</a>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Social Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Twitter</a>
+                        <a href="#" class="footer-link">Instagram</a>
+                        <a href="#" class="footer-link">Youtube</a>
+                        <a href="#" class="footer-link">Linkedin</a>
+                    </div>
+                </div>
+
+                <!-- Subscribe Section -->
+                <div class="footer-subscribe-section">
+                    <h3 class="footer-section-title">Subscribe for news</h3>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Enter your email.." class="subscribe-input" required />
+                        <button type="submit" class="subscribe-button">Subscribe</button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">@copy 2025</p>
+                <div class="footer-legal-links">
+                    <a href="#" class="footer-legal-link">Terms & Conditions</a>
+                    <div class="footer-separator"></div>
+                    <a href="#" class="footer-legal-link">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <!--Import jQuery before materialize.js-->
+    <script src="js/main.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/custom.js"></script>
+</body>
+
+
+<!-- Mirrored from rn53themes.net/themes/demo/education-master/contact-us.html by HTTrack Website Copier/3.x [XR&CO'2014], Mon, 12 Jan 2026 09:34:12 GMT -->
+</html>

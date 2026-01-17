@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Awards & Achievements - Education Master</title>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Education master awards and achievements">
+    <meta name="keyword" content="education awards, college achievements, university recognition">
+    
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link href="css/bootstrap.css" rel="stylesheet" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/style-mob.css" rel="stylesheet" />
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Achievement Stats Section */
+        .achievement-stats {
+            background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+            padding: 80px 0;
+            margin-bottom: 60px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .achievement-stats::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M 100 0 L 0 0 0 100" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100%" height="100%" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .stats-container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .stat-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 40px 20px;
+            text-align: center;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeInUp 0.6s ease backwards;
+        }
+
+        .stat-card:nth-child(1) { animation-delay: 0.1s; }
+        .stat-card:nth-child(2) { animation-delay: 0.2s; }
+        .stat-card:nth-child(3) { animation-delay: 0.3s; }
+        .stat-card:nth-child(4) { animation-delay: 0.4s; }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .stat-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .stat-icon {
+            font-size: 48px;
+            color: #ffd700;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-10px);
+            }
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .stat-label {
+            font-size: 18px;
+            color: rgba(255, 255, 255, 0.9);
+            font-weight: 500;
+        }
+
+        /* Awards Gallery */
+        .awards-gallery {
+            margin: 60px 0;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .award-card {
+            background: #fff;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: scaleIn 0.6s ease backwards;
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .award-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .award-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .award-card:hover .award-image {
+            transform: scale(1.1);
+        }
+
+        .award-content {
+            padding: 25px;
+        }
+
+        .award-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #ffd700, #ffed4e);
+            color: #333;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .award-title {
+            font-size: 20px;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .award-description {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .award-year {
+            color: #667eea;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Success Stories */
+        .success-stories {
+            margin: 80px 0;
+        }
+
+        .stories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .story-card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s;
+        }
+
+        .story-card::before {
+            content: '"';
+            position: absolute;
+            top: -20px;
+            left: 20px;
+            font-size: 120px;
+            color: rgba(102, 126, 234, 0.1);
+            font-family: Georgia, serif;
+        }
+
+        .story-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .story-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .story-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #667eea;
+        }
+
+        .story-info h5 {
+            margin: 0;
+            color: #333;
+            font-size: 18px;
+        }
+
+        .story-info p {
+            margin: 5px 0 0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .story-text {
+            color: #666;
+            line-height: 1.8;
+            font-style: italic;
+            position: relative;
+            z-index: 2;
+        }
+
+        .story-achievement {
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #e0e0e0;
+            color: #667eea;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        /* Accreditation Section */
+        .accreditation-section {
+            background: #fff;
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .accreditation-logos {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 40px;
+            opacity: 0.7;
+        }
+
+        .accreditation-logos img {
+            height: 80px;
+            filter: grayscale(100%);
+            transition: all 0.3s;
+        }
+
+        .accreditation-logos img:hover {
+            filter: grayscale(0%);
+            transform: scale(1.1);
+        }
+
+        /* Footer Styles - COPIED FROM INDEX.HTML */
+        .footer {
+            background-color: #000000;
+            padding: 3rem 1rem;
+        }
+
+        .footer-container {
+            width: 100%;
+            max-width: 80rem;
+            margin: 0 auto;
+        }
+
+        .footer-grid {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 3rem 2rem;
+        }
+
+        img#logic {
+            width: 32%;
+            border-radius: 24%;
+        }
+
+        .footer-logo-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-logo {
+            display: inline-block;
+        }
+
+        .footer-divider {
+            width: 100%;
+            max-width: 13rem;
+            height: 1px;
+            margin-top: 2rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-description {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 1.5rem;
+            max-width: 32rem;
+            line-height: 1.625;
+        }
+
+        .footer-links-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .footer-section-title {
+            font-size: 0.875rem;
+            color: #ffffff;
+            font-weight: 500;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .footer-link {
+            font-size: 0.875rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-link:hover {
+            color: #ffffff;
+        }
+
+        .footer-subscribe-section {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .subscribe-form {
+            display: flex;
+            align-items: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            gap: 0.5rem;
+            height: 3.25rem;
+            max-width: 20rem;
+            width: 100%;
+            border-radius: 9999px;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        .subscribe-input {
+            width: 100%;
+            height: 100%;
+            padding-left: 1.5rem;
+            outline: none;
+            font-size: 0.875rem;
+            background-color: transparent;
+            color: #ffffff;
+            border: none;
+        }
+
+        .subscribe-input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.75rem;
+        }
+
+        .subscribe-button {
+            background: linear-gradient(to bottom, #5623D8, #7B53E2);
+            width: 14rem;
+            height: 2.5rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            color: #ffffff;
+            cursor: pointer;
+            margin-right: 0.375rem;
+            border: none;
+            transition: transform 0.2s;
+        }
+
+        .subscribe-button:active {
+            transform: scale(0.95);
+        }
+
+        .footer-bottom-divider {
+            width: 100%;
+            height: 1px;
+            margin-top: 4rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #000000, rgba(255, 255, 255, 0.25), #000000);
+        }
+
+        .footer-bottom {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+        }
+
+        .footer-copyright {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        .footer-legal-links {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        .footer-legal-link {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.6);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+
+        .footer-legal-link:hover {
+            color: #ffffff;
+        }
+
+        .footer-separator {
+            width: 1px;
+            height: 1rem;
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+
+        @media (min-width: 768px) {
+            .footer {
+                padding: 3rem 1.5rem;
+            }
+
+            .footer-logo-section,
+            .footer-links-section,
+            .footer-subscribe-section {
+                align-items: flex-start;
+                text-align: left;
+            }
+
+            .footer-logo-section {
+                width: 45%;
+            }
+
+            .footer-links-section {
+                width: 45%;
+            }
+
+            .footer-subscribe-section {
+                width: 45%;
+            }
+
+            .footer-bottom {
+                flex-direction: row;
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .footer {
+                padding: 3rem 2rem;
+            }
+
+            .footer-logo-section {
+                width: 35%;
+            }
+
+            .footer-links-section {
+                width: 15%;
+            }
+
+            .footer-subscribe-section {
+                width: 25%;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .stat-number {
+                font-size: 36px;
+            }
+
+            .stories-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- MOBILE MENU - Same as index.html -->
+    <section>
+        <div class="ed-mob-menu">
+            <div class="ed-mob-menu-con">
+                <div class="ed-mm-left">
+                    <div class="wed-logo">
+                        <a href="index.html"><img src="images/12.png" alt="" /></a>
+                    </div>
+                </div>
+                <div class="ed-mm-right">
+                    <div class="ed-mm-menu">
+                        <a href="#!" class="ed-micon">
+                            <i class="fab fa-bars"></i>
+                        </a>
+                        <div class="ed-mm-inn">
+                            <a href="#!" class="ed-mi-close">
+                                <i class="fab fa-times"></i>
+                            </a>
+                            <h4>All Courses</h4>
+                            
+                            <h4>User Account</h4>
+                            <ul>
+                                <li><a href="Sign.html">Sign In</a></li>
+                                <li><a href="register.html">Register</a></li>
+                            </ul>
+                            <h4>All Pages</h4>
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li><a href="about.html">About us</a></li>
+                                <li><a href="admission.html">Admission</a></li>
+                                <li><a href="all-courses.html">All courses</a></li>
+                                <li><a href="course-details.html">Course details</a></li>
+                                <li><a href="awards.html">Awards</a></li>
+                                <li><a href="seminar.html">Seminar</a></li>
+                                <li><a href="events.html">Events</a></li>
+                                <li><a href="event-details.html">Event details</a></li>
+                                <li><a href="event-register.html">Event register</a></li>
+                                <li><a href="contact-us.html">Contact us</a></li>
+                            </ul>
+                            <h4>User Profile</h4>
+                            <ul>
+                                <li><a href="dashboard.html">User profile</a></li>
+                                <li><a href="db-courses.html">Courses</a></li>
+                                <li><a href="db-exams.html">Exams</a></li>
+                                <li><a href="db-profile.html">Profile</a></li>
+                                <li><a href="db-time-line.html">Time line</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOP BAR - Same as index.html -->
+    <section>
+        <div class="ed-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="ed-com-t1-left">
+                            <ul>
+                                <li><a href="#">📍 Address Lake Road, Suite 180 Farmington Hills, Michigan, U.S.A.</a></li>
+                                <li><a href="#">Phone: +101-1231-1231</a></li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-right">
+                            <ul>
+                                <li><a href="Sign.html">Sign In</a></li>
+                                <li><a href="register.html">Sign Up</a></li>
+                            </ul>
+                        </div>
+                        <div class="ed-com-t1-social">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook"></i></a></li>
+                                <li><a href="#"><i class="fa-brands fa-whatsapp"></i></a></li>
+                                <li><a href="#"><i class="fab fa-x-twitter"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- NAVIGATION - Same as index.html -->
+        <div class="top-logo" data-spy="affix" data-offset-top="250">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="wed-logo">
+                            <a href="index.html"><img src="images/12.png" alt=""></a>
+                        </div>
+                        <div class="main-menu">
+                            <ul>
+                                <li><a href="index.html">Home</a></li>
+                                <li class="about-menu">
+                                    <a href="about.html" class="mm-arr">About us</a>
+                                    <div class="mm-pos">
+                                        <div class="about-mm m-menu">
+                                            <div class="m-menu-inn">
+                                                <div class="mm1-com mm1-s1">
+                                                    <div class="ed-course-in">
+                                                        <a class="course-overlay menu-about" href="admission.html">
+                                                            <img src="images/h-about.jpg" alt="">
+                                                            <span>Academics</span>
+                                                        </a>
+                                                    </div>
+                                                </div>
+                                                <div class="mm1-com mm1-s2">
+                                                    <p>Want to change the world? At Berkeley we're doing just that. When you join the Golden Bear community, you're part of an institution that shifts the global conversation every single day.</p>
+                                                    <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                </div>
+                                                <div class="mm1-com mm1-s3">
+                                                    <ul>
+                                                        <li><a href="all-courses.html">All Courses</a></li>
+                                                        <li><a href="course-details.html">Course details</a></li>
+                                                        <li><a href="about.html">About</a></li>
+                                                        <li><a href="admission.html">Admission</a></li>
+                                                        <li><a href="awards.html">Awards</a></li>
+                                                    </ul>
+                                                </div>
+                                                <div class="mm1-com mm1-s4">
+                                                    <ul>
+                                                        <li><a href="dashboard.html">Student profile</a></li>
+                                                        <li><a href="db-courses.html">Dashboard courses</a></li>
+                                                        <li><a href="db-exams.html">Dashboard exams</a></li>
+                                                        <li><a href="db-profile.html">Dashboard profile</a></li>
+                                                        <li><a href="db-time-line.html">Dashboard timeline</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="admi-menu">
+                                    <a href="#" class="mm-arr">Admission</a>
+                                    <div class="mm-pos">
+                                        <div class="admi-mm m-menu">
+                                            <div class="m-menu-inn">
+                                                <div class="mm2-com mm1-com mm1-s1">
+                                                    <div class="ed-course-in">
+                                                        <a class="course-overlay" href="about.html">
+                                                            <img src="images/h-about1.jpg" alt="">
+                                                            <span>Academics</span>
+                                                        </a>
+                                                    </div>
+                                                    <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros. Vestibulum congue nec eros quis lacinia.</p>
+                                                    <a href="about.html" class="mm-r-m-btn">Read more</a>
+                                                </div>
+                                                <div class="mm2-com mm1-com mm1-s1">
+                                                    <div class="ed-course-in">
+                                                        <a class="course-overlay" href="admission.html">
+                                                            <img src="images/h-adm1.jpg" alt="">
+                                                            <span>Admission</span>
+                                                        </a>
+                                                    </div>
+                                                    <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros.</p>
+                                                    <a href="admission.html" class="mm-r-m-btn">Read more</a>
+                                                </div>
+                                                <div class="mm2-com mm1-com mm1-s1">
+                                                    <div class="ed-course-in">
+                                                        <a class="course-overlay" href="awards.html">
+                                                            <img src="images/h-cam1.jpg" alt="">
+                                                            <span>History & awards</span>
+                                                        </a>
+                                                    </div>
+                                                    <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros.</p>
+                                                    <a href="awards.html" class="mm-r-m-btn">Read more</a>
+                                                </div>
+                                                <div class="mm2-com mm1-com mm1-s4">
+                                                    <div class="ed-course-in">
+                                                        <a class="course-overlay" href="seminar.html">
+                                                            <img src="images/h-res1.jpg" alt="">
+                                                            <span>Seminar 2025</span>
+                                                        </a>
+                                                    </div>
+                                                    <p>Donec lacus libero, rutrum ac sollicitudin sed, mattis non eros.</p>
+                                                    <a href="seminar.html" class="mm-r-m-btn">Read more</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li><a href="all-courses.html">All Courses</a></li>
+                                <li><a href="events.html">Events</a></li>
+                                <li><a href="dashboard.html">Student</a></li>
+                                <li><a href="contact-us.html">Contact us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="all-drop-down-menu"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEARCH BAR - Same as index.html -->
+        <div class="search-top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="search-form">
+                            <form>
+                                <div class="sf-type">
+                                    <div class="sf-input">
+                                        <input type="text" id="sf-box" placeholder="Search course and discount courses">
+                                    </div>
+                                    <div class="sf-list">
+                                        <h4>Top Courses</h4>
+                                        <ul>
+                                            <li><a href="course-details.html">Web Development</a></li>
+                                            <li><a href="course-details.html">Data Science & Analytics</a></li>
+                                            <li><a href="course-details.html">Graphic Design & Digital Arts</a></li>
+                                            <li><a href="course-details.html">Artificial Intelligence & Machine Learning</a></li>
+                                            <li><a href="course-details.html">Business & Entrepreneurship</a></li>
+                                            <li><a href="course-details.html">Creative Writing & Journalism</a></li>
+                                            <li><a href="course-details.html">Digital Marketing</a></li>
+                                            <li><a href="course-details.html">Cybersecurity Fundamentals</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                                <div class="sf-submit">
+                                    <input type="submit" value="Search Course">
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENT STATS SECTION -->
+    <section class="achievement-stats">
+        <div class="container stats-container">
+            <div class="row">
+                <div class="col-md-12 text-center" style="margin-bottom: 40px;">
+                    <h2 style="color: #fff; font-size: 24px; font-weight: 700;">Our Achievements in Numbers</h2>
+                    <p style="color: rgba(255,255,255,0.9); font-size: 18px;">Celebrating excellence in education and student success</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa fa-trophy"></i></div>
+                        <span class="stat-number" data-target="150">0</span>
+                        <div class="stat-label">Awards Won</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa fa-graduation-cap"></i></div>
+                        <span class="stat-number" data-target="50000">0</span>
+                        <div class="stat-label">Graduates</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa fa-star"></i></div>
+                        <span class="stat-number" data-target="98">0</span>
+                        <div class="stat-label">Success Rate %</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa fa-users"></i></div>
+                        <span class="stat-number" data-target="500">0</span>
+                        <div class="stat-label">Expert Faculty</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AWARDS GALLERY SECTION -->
+    <section class="awards-gallery">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <div class="con-title">
+                        <h2>Recent <span>Awards & Recognition</span></h2>
+                        <p>Celebrating our commitment to educational excellence and innovation</p>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-grid">
+                <div class="award-card">
+                    <a href="admission.html" class="award-link">
+                        <img src="https://i.pinimg.com/736x/fa/a2/67/faa267ecdf8acd7d1139cc95d1347f3b.jpg" 
+                             alt="Award" 
+                             class="award-image">
+                    </a>
+                    <div class="award-content">
+                        <span class="award-badge">🏆 National Award</span>
+                        <h3 class="award-title">Best Educational Institution</h3>
+                        <p class="award-description">
+                            Recognized for outstanding contribution to higher education and student development programs.
+                        </p>
+                        <div class="award-year">📅 2024</div>
+                    </div>
+                </div>
+
+                <div class="award-card">
+                    <a href="admission.html" class="award-link">
+                        <img src="https://i.pinimg.com/736x/50/7f/22/507f2245014a63e0616218fb93d6222f.jpg" alt="Award" class="award-image">
+                    </a>
+                    <div class="award-content">
+                        <span class="award-badge">⭐ Excellence Award</span>
+                        <h3 class="award-title">Innovation in Teaching</h3>
+                        <p class="award-description">Honored for implementing cutting-edge teaching methodologies and digital learning platforms.</p>
+                        <div class="award-year">📅 2024</div>
+                    </div>
+                </div>
+
+                <div class="award-card">
+                    <a href="admission.html" class="award-link">
+                        <img src="https://i.pinimg.com/1200x/aa/0e/f8/aa0ef8f07a662a3214dcb2679d4eaab1.jpg" alt="Award" class="award-image">
+                    </a>
+                    <div class="award-content">
+                        <span class="award-badge">🎓 Academic Excellence</span>
+                        <h3 class="award-title">Top Placement Record</h3>
+                        <p class="award-description">Achieved 98% placement rate with students joining top multinational companies worldwide.</p>
+                        <div class="award-year">📅 2023</div>
+                    </div>
+                </div>
+
+                <div class="award-card">
+                    <a href="admission.html" class="award-link">
+                        <img src="https://i.pinimg.com/736x/e7/6d/0b/e76d0b3814b1e7239a95f7ea09c1515b.jpg" alt="Award" class="award-image">
+                    </a>
+                    <div class="award-content">
+                        <span class="award-badge">🌟 Research Excellence</span>
+                        <h3 class="award-title">Outstanding Research Contribution</h3>
+                        <p class="award-description">Recognized for groundbreaking research in AI, Machine Learning, and Sustainable Technology.</p>
+                        <div class="award-year">📅 2023</div>
+                    </div>
+                </div>
+
+                <div class="award-card">
+                    <a href="admission.html" class="award-link">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=250&fit=crop" alt="Award" class="award-image">
+                    </a>
+                    <div class="award-content">
+                        <span class="award-badge">💼 Industry Partner</span>
+                        <h3 class="award-title">Best Industry Collaboration</h3>
+                        <p class="award-description">Awarded for exceptional partnerships with leading tech companies and Fortune 500 organizations.</p>
+                        <div class="award-year">📅 2023</div>
+                    </div>
+                </div>
+
+                <div class="award-card">
+                    <a href="admission.html" class="award-link">
+                        <img src="https://i.pinimg.com/1200x/40/e1/3f/40e13fb2dfa62cc102320b56489b52f2.jpg" alt="Award" class="award-image">
+                    </a>
+                    <div class="award-content">
+                        <span class="award-badge">🌍 Global Recognition</span>
+                        <h3 class="award-title">International Education Award</h3>
+                        <p class="award-description">Recognized globally for promoting cross-cultural learning and international student exchange programs.</p>
+                        <div class="award-year">📅 2022</div>
+                    </div>
+                </div>
+
+                <div class="award-card">
+    <a href="admission.html" class="award-link">
+        <img src="https://i.pinimg.com/1200x/0a/db/37/0adb3722e722b445d0c6efba40420823.jpg" alt="Award" class="award-image">
+    </a>
+    <div class="award-content">
+        <span class="award-badge">🌱 Green Campus</span>
+        <h3 class="award-title">Sustainability Leadership Award</h3>
+        <p class="award-description">
+            Awarded for outstanding commitment to eco-friendly infrastructure and sustainable practices.
+        </p>
+        <div class="award-year">📅 2023</div>
+    </div>
+</div>
+
+<div class="award-card">
+    <a href="admission.html" class="award-link">
+        <img src="https://i.pinimg.com/736x/de/f1/8d/def18d865e8d324486cdc17e7bb7cd5d.jpg" alt="Award" class="award-image">
+    </a>
+    <div class="award-content">
+        <span class="award-badge">💡 Innovation Leader</span>
+        <h3 class="award-title">Excellence in Innovation</h3>
+        <p class="award-description">
+            Recognized for adopting advanced technologies and innovative teaching methodologies.
+        </p>
+        <div class="award-year">📅 2021</div>
+    </div>
+</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STUDENT SUCCESS STORIES -->
+    <section class="success-stories">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 text-center">
+                    <div class="con-title">
+                        <h2>Student <span>Success Stories</span></h2>
+                        <p>Hear from our alumni who are making a difference in the world</p>
+                    </div>
+                </div>
+            </div>
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-header">
+                        <img src="https://i.pravatar.cc/150?img=12" alt="Student" class="story-avatar">
+                        <div class="story-info">
+                            <h5>Sarah Johnson</h5>
+                            <p>Class of 2022 - Computer Science</p>
+                        </div>
+                    </div>
+                    <p class="story-text">Education Master provided me with not just knowledge, but the confidence to pursue my dreams. The faculty mentorship and industry connections helped me land my dream job at Google.</p>
+                    <div class="story-achievement">🎯 Now working as Software Engineer at Google</div>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-header">
+                        <img src="https://i.pravatar.cc/150?img=33" alt="Student" class="story-avatar">
+                        <div class="story-info">
+                            <h5>Michael Chen</h5>
+                            <p>Class of 2021 - Business Administration</p>
+                        </div>
+                    </div>
+                    <p class="story-text">The practical approach to learning and real-world projects prepared me exceptionally well. I'm grateful for the entrepreneurship program that helped me start my own successful venture.</p>
+                    <div class="story-achievement">🚀 Founder & CEO of TechStart Inc.</div>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-header">
+                        <img src="https://i.pravatar.cc/150?img=47" alt="Student" class="story-avatar">
+                        <div class="story-info">
+                            <h5>Priya Sharma</h5>
+                            <p>Class of 2023 - Data Science</p>
+                        </div>
+                    </div>
+                    <p class="story-text">The research opportunities and state-of-the-art labs gave me hands-on experience with cutting-edge technologies. This institution shaped my career in AI and machine learning.</p>
+                    <div class="story-achievement">🤖 AI Research Scientist at Microsoft</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCREDITATION LOGOS -->
+    <section class="accreditation-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="con-title">
+                        <h2>Accredited <span>& Recognized By</span></h2>
+                        <p>Affiliated with prestigious educational bodies and organizations</p>
+                    </div>
+                    <div class="accreditation-logos">
+                        <img src="https://i.pinimg.com/1200x/95/bf/a0/95bfa05ebb7ebcf657ce49d893015faf.jpg" alt="NAAC">
+                        <img src="https://i.pinimg.com/1200x/7f/a7/a2/7fa7a27936dc145943bffb68048c968c.jpg" alt="UGC">
+                        <img src="https://i.pinimg.com/736x/43/5e/42/435e42d13fe7f1f6c5125ecc1cd3d6a9.jpg" alt="NBA">
+                        <img src="https://i.pinimg.com/736x/3e/55/5d/3e555d13595e2ae7037be6a8473953b7.jpg" alt="ISO">
+                        <img src="https://i.pinimg.com/1200x/e6/5e/48/e65e481bca3953203cafec7556bdeebd.jpg" alt="AICTE">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER - EXACT COPY FROM INDEX.HTML -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <!-- Logo Section -->
+                <div class="footer-logo-section">
+                    <a href="#" class="footer-logo">
+                        <img id="logic" src="./images/logic.png" alt="B2B Website Logo" class="site-logo">
+                    </a>
+                    <div class="footer-divider"></div>
+                    <p class="footer-description">
+                        PrebuiltUI is a growing collection of beautifully designed, production-ready Tailwind CSS UI components.
+                    </p>
+                </div>
+
+                <!-- Important Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Important Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Home</a>
+                        <a href="#" class="footer-link">About</a>
+                        <a href="#" class="footer-link">Portfolio</a>
+                        <a href="#" class="footer-link">Contact</a>
+                        <a href="#" class="footer-link">FAQ</a>
+                    </div>
+                </div>
+
+                <!-- Social Links -->
+                <div class="footer-links-section">
+                    <h3 class="footer-section-title">Social Links</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Twitter</a>
+                        <a href="#" class="footer-link">Instagram</a>
+                        <a href="#" class="footer-link">Youtube</a>
+                        <a href="#" class="footer-link">Linkedin</a>
+                    </div>
+                </div>
+
+                <!-- Subscribe Section -->
+                <div class="footer-subscribe-section">
+                    <h3 class="footer-section-title">Subscribe for news</h3>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Enter your email.." class="subscribe-input" required />
+                        <button type="submit" class="subscribe-button">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom-divider"></div>
+
+            <div class="footer-bottom">
+                <p class="footer-copyright">@copy 2025</p>
+                <div class="footer-legal-links">
+                    <a href="#" class="footer-legal-link">Terms & Conditions</a>
+                    <div class="footer-separator"></div>
+                    <a href="#" class="footer-legal-link">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JAVASCRIPT FOR COUNTER ANIMATION -->
+    <script>
+        // Counter Animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.stat-number');
+            
+            counters.forEach(counter => {
+                const target = parseInt(counter.getAttribute('data-target'));
+                const duration = 2000;
+                const increment = target / (duration / 16);
+                let current = 0;
+                
+                const updateCounter = () => {
+                    current += increment;
+                    if (current < target) {
+                        counter.textContent = Math.floor(current);
+                        requestAnimationFrame(updateCounter);
+                    } else {
+                        counter.textContent = target;
+                    }
+                };
+                
+                updateCounter();
+            });
+        }
+
+        // Trigger animation when stats section is in view
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const statsSection = document.querySelector('.achievement-stats');
+        if (statsSection) {
+            observer.observe(statsSection);
+        }
+
+        // Mobile Menu Toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const menuIcon = document.querySelector('.ed-micon');
+            const closeIcon = document.querySelector('.ed-mi-close');
+            const mobileMenu = document.querySelector('.ed-mm-inn');
+
+            if (menuIcon) {
+                menuIcon.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    mobileMenu.style.left = '0';
+                });
+            }
+
+            if (closeIcon) {
+                closeIcon.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    mobileMenu.style.left = '-100%';
+                });
+            }
+        });
+
+        // Subscribe Form Handler
+        document.querySelector('.subscribe-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = document.querySelector('.subscribe-input').value;
+            alert('Thank you for subscribing with: ' + email);
+            this.reset();
+        });
+    </script>
+
+    <!-- Import Scripts -->
+    <script src="js/main.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/custom.js"></script>
+
+</body>
+</html>
